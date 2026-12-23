@@ -1,29 +1,43 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Vrushabh Donge develops AI, intelligent control, and optimization methods for grid modernization and power-electronics reliability.">
-  <meta name="theme-color" content="#071611">
-  <meta property="og:title" content="Vrushabh Donge — AI, Control & Grid Modernization">
+  <meta name="theme-color" content="#06140f">
+  <link rel="canonical" href="https://vrushabhd1.github.io/">
+  <meta property="og:title" content="Vrushabh Donge — AI, Control &amp; Grid Modernization">
   <meta property="og:description" content="Research at the intersection of machine learning, control, and energy systems.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vrushabhd1.github.io/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('vd-theme');
+        const theme = saved === 'light' ? 'light' : 'dark';
+        document.documentElement.dataset.theme = theme;
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#f5f8f2' : '#06140f');
+      } catch {}
+    })();
+  </script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
-  <title>Vrushabh Donge — AI, Control & Grid Modernization</title>
+  <title>Vrushabh Donge — AI, Control &amp; Grid Modernization</title>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header" data-header>
+    <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
     <a class="brand" href="#top" aria-label="Vrushabh Donge, home">
       <span class="brand-mark">VD</span>
       <span class="brand-copy"><strong>Vrushabh Donge</strong><small>Research portfolio</small></span>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-      <span></span><span></span><span></span><span class="sr-only">Open navigation</span>
-    </button>
     <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
       <a href="#work">Work</a>
       <a href="#research">Research</a>
@@ -31,6 +45,20 @@
       <a href="#journey">Journey</a>
       <a class="nav-contact" href="#contact">Connect</a>
     </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" aria-pressed="false" title="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+        </svg>
+      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span><span class="sr-only">Open navigation</span>
+      </button>
+    </div>
   </header>
 
   <main id="main">
@@ -76,7 +104,7 @@
         </svg>
         <div class="portrait-frame">
           <img src="assets/profile.jpg" width="571" height="644" alt="Vrushabh Donge" fetchpriority="high">
-          <div class="portrait-caption"><span>Research focus</span><strong>Grid intelligence & reliability</strong></div>
+          <div class="portrait-caption"><span>Research focus</span><strong>Grid intelligence &amp; reliability</strong></div>
         </div>
         <div class="signal-card signal-card-top" aria-hidden="true"><span class="pulse"></span> Real-time control</div>
         <div class="signal-card signal-card-bottom" aria-hidden="true"><strong>13</strong> peer-reviewed papers</div>
@@ -89,7 +117,7 @@
       <div class="proof-item"><strong>2024–Now</strong><span>Energy systems research at ORNL</span></div>
       <div class="proof-item"><strong>Ph.D.</strong><span>Electrical Engineering, UT Arlington</span></div>
       <div class="proof-item"><strong>4.00</strong><span>Doctoral GPA</span></div>
-      <div class="proof-item"><strong>IEEE</strong><span>Author, reviewer & member</span></div>
+      <div class="proof-item"><strong>IEEE</strong><span>Author, reviewer &amp; member</span></div>
     </section>
 
     <section class="section work-section" id="work" aria-labelledby="work-title">
@@ -108,18 +136,56 @@
             <li>Neural networks</li><li>OpenDSS</li><li>Co-simulation</li><li>Voltage regulation</li>
           </ul>
         </div>
-        <div class="case-visual voltage-demo" aria-label="Stylized feeder voltage profile">
-          <div class="chart-head"><span>Feeder voltage profile</span><span>Control band</span></div>
-          <svg viewBox="0 0 640 300" role="img" aria-label="Voltage lines converging into a stable operating band">
-            <defs><linearGradient id="area-fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#bdff50" stop-opacity=".24"/><stop offset="1" stop-color="#bdff50" stop-opacity="0"/></linearGradient></defs>
-            <g class="grid-lines"><path d="M20 55H620M20 110H620M20 165H620M20 220H620M20 275H620"/><path d="M80 20V280M200 20V280M320 20V280M440 20V280M560 20V280"/></g>
-            <rect x="20" y="122" width="600" height="60" rx="4" class="control-band"/>
-            <path class="area" d="M20 232 C90 215 115 95 170 108 S260 205 320 176 S399 94 460 138 S535 171 620 150 L620 280 L20 280Z"/>
-            <path class="line line-raw" d="M20 232 C90 215 115 95 170 108 S260 205 320 176 S399 94 460 138 S535 171 620 150"/>
-            <path class="line line-control" d="M20 202 C100 190 120 143 180 148 S270 174 330 158 S410 138 470 151 S545 160 620 154"/>
-            <circle cx="620" cy="154" r="6" class="chart-node"/>
+        <div class="case-visual voltage-demo" data-mode="compare" aria-label="Interactive feeder voltage profile">
+          <div class="chart-head">
+            <div class="chart-title-group">
+              <span>Feeder voltage profile</span>
+              <output class="chart-readout" data-chart-readout>ANSI C84.1 · 0.95–1.05 p.u.</output>
+            </div>
+            <div class="chart-modes" role="group" aria-label="Voltage profile view">
+              <button class="chart-mode active" type="button" data-chart-mode="compare" aria-pressed="true">Compare</button>
+              <button class="chart-mode" type="button" data-chart-mode="raw" aria-pressed="false">Baseline</button>
+              <button class="chart-mode" type="button" data-chart-mode="control" aria-pressed="false">Coordinated</button>
+            </div>
+          </div>
+          <svg class="voltage-svg" viewBox="0 0 640 300" data-voltage-svg tabindex="0" role="img" aria-label="Interactive 33-bus distribution feeder voltage profile comparing uncoordinated baseline excursions against neural-network coordinated regulation within 0.95 to 1.05 per-unit">
+            <defs>
+              <linearGradient id="area-fill" x1="0" y1="0" x2="0" y2="1">
+                <stop stop-color="#bdff50" stop-opacity=".24"/>
+                <stop offset="1" stop-color="#bdff50" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <g class="grid-lines">
+              <path d="M52 60H612M52 105H612M52 150H612M52 195H612M52 240H612"/>
+              <path d="M52 36V256M227 36V256M420 36V256M612 36V256"/>
+            </g>
+            <rect x="52" y="105" width="560" height="90" rx="4" class="control-band"/>
+            <path class="nominal-line" d="M52 150H612"/>
+            <g class="axis-labels" aria-hidden="true">
+              <text x="44" y="109" text-anchor="end">1.05</text>
+              <text x="44" y="154" text-anchor="end">1.00</text>
+              <text x="44" y="199" text-anchor="end">0.95</text>
+              <text x="52" y="276" text-anchor="start">Bus 01</text>
+              <text x="227" y="276" text-anchor="middle">Bus 11</text>
+              <text x="420" y="276" text-anchor="middle">Bus 22</text>
+              <text x="612" y="276" text-anchor="end">Bus 33</text>
+            </g>
+            <path class="area" data-area-path d="M52 141 C130 135 200 138 280 144 S440 156 612 147 L612 256 L52 256Z"/>
+            <path class="line line-raw" data-raw-path d="M52 139 C120 110 155 88 210 92 S350 218 460 220 S560 198 612 196"/>
+            <path class="line line-control" data-control-path d="M52 141 C130 135 200 138 280 144 S440 156 612 147"/>
+            <g class="chart-cursor" data-chart-cursor hidden>
+              <line data-cursor-line x1="52" x2="52" y1="36" y2="256"/>
+              <circle class="cursor-dot raw" data-cursor-raw cx="52" cy="139" r="5"/>
+              <circle class="cursor-dot control" data-cursor-control cx="52" cy="141" r="6"/>
+            </g>
           </svg>
-          <div class="chart-legend"><span><i class="raw-dot"></i>Baseline</span><span><i class="control-dot"></i>Coordinated</span></div>
+          <div class="chart-footer">
+            <div class="chart-legend">
+              <span><i class="raw-dot"></i>Baseline</span>
+              <span><i class="control-dot"></i>NN Coordinated</span>
+            </div>
+            <span class="chart-stat" data-chart-stat>Max |ΔV|: 0.015 p.u. · 33/33 buses in band</span>
+          </div>
         </div>
       </article>
 
@@ -175,63 +241,91 @@
           <h2 id="publications-title">Research in control, learning, and energy systems.</h2>
         </div>
         <div class="publication-links">
-          <a href="https://scholar.google.com/citations?user=Zb04ci4AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://scholar.google.com/citations?user=Zb04ci4AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
           <a href="https://orcid.org/0000-0002-3165-9852" target="_blank" rel="noopener">ORCID</a>
         </div>
       </div>
 
       <div class="publication-tools reveal">
         <div class="filter-group" role="group" aria-label="Filter publications">
-          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All</button>
-          <button class="filter-button" type="button" data-filter="journal" aria-pressed="false">Journals</button>
-          <button class="filter-button" type="button" data-filter="conference" aria-pressed="false">Conferences</button>
-          <button class="filter-button" type="button" data-filter="dissertation" aria-pressed="false">Dissertation</button>
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All <span>14</span></button>
+          <button class="filter-button" type="button" data-filter="journal" aria-pressed="false">Journals <span>6</span></button>
+          <button class="filter-button" type="button" data-filter="conference" aria-pressed="false">Conferences <span>7</span></button>
+          <button class="filter-button" type="button" data-filter="dissertation" aria-pressed="false">Dissertation <span>1</span></button>
         </div>
         <label class="publication-search"><span class="sr-only">Search publications</span><input type="search" id="publication-search" placeholder="Search title, venue, or year"><i aria-hidden="true"></i></label>
       </div>
 
       <div class="publication-list" aria-live="polite">
         <article class="publication-item reveal" data-type="conference" data-search="2025 data driven voltage regulation distribution grid nonlinear autoregressive narx ieee ecce">
-          <div class="pub-year">2025</div><div class="pub-main"><span class="pub-type">Conference</span><h3>Data-Driven Voltage Regulation of Distribution Grid Using Nonlinear Autoregressive Model with Exogenous Inputs (NARX)</h3><p>V. S. Donge, J. O. P. Pinto, A. Adib, R. S. K. Moorthy, M. Chinthavali · IEEE ECCE</p></div><a class="pub-link" href="https://ieeexplore.ieee.org/abstract/document/11259959" target="_blank" rel="noopener" aria-label="Open NARX voltage regulation paper">View paper</a>
+          <div class="pub-year">2025</div>
+          <div class="pub-main"><span class="pub-type">Conference</span><h3>Data-Driven Voltage Regulation of Distribution Grid Using Nonlinear Autoregressive Model with Exogenous Inputs (NARX)</h3><p><strong>V. S. Donge</strong>, J. O. P. Pinto, A. Adib, R. S. K. Moorthy, M. Chinthavali · IEEE ECCE</p></div>
+          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for NARX voltage regulation paper">Cite</button><a class="pub-link" href="https://ieeexplore.ieee.org/abstract/document/11259959" target="_blank" rel="noopener" aria-label="Open NARX voltage regulation paper">View paper</a></div>
         </article>
         <article class="publication-item reveal" data-type="journal" data-search="2024 efficient reward shaping multiagent systems ieee transactions control network systems">
-          <div class="pub-year">2024</div><div class="pub-main"><span class="pub-type">Journal</span><h3>Efficient Reward Shaping for Multiagent Systems</h3><p>V. S. Donge, B. Lian, F. L. Lewis, A. Davoudi · IEEE TCNS</p></div><a class="pub-link" href="https://doi.org/10.1109/TCNS.2024.3401000" target="_blank" rel="noopener" aria-label="Open Efficient Reward Shaping paper">View paper</a>
+          <div class="pub-year">2024</div>
+          <div class="pub-main"><span class="pub-type">Journal</span><h3>Efficient Reward Shaping for Multiagent Systems</h3><p><strong>V. S. Donge</strong>, B. Lian, F. L. Lewis, A. Davoudi · IEEE TCNS</p></div>
+          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Efficient Reward Shaping paper">Cite</button><a class="pub-link" href="https://doi.org/10.1109/TCNS.2024.3401000" target="_blank" rel="noopener" aria-label="Open Efficient Reward Shaping paper">View paper</a></div>
         </article>
         <article class="publication-item reveal" data-type="journal" data-search="2024 2023 data efficient reinforcement learning complex nonlinear systems ieee transactions cybernetics">
-          <div class="pub-year">2024</div><div class="pub-main"><span class="pub-type">Journal</span><h3>Data-Efficient Reinforcement Learning for Complex Nonlinear Systems</h3><p>V. S. Donge, B. Lian, F. L. Lewis, A. Davoudi · IEEE Transactions on Cybernetics</p></div><a class="pub-link" href="https://ieeexplore.ieee.org/document/10302347" target="_blank" rel="noopener" aria-label="Open Data-Efficient Reinforcement Learning paper">View paper</a>
+          <div class="pub-year">2024</div>
+          <div class="pub-main"><span class="pub-type">Journal</span><h3>Data-Efficient Reinforcement Learning for Complex Nonlinear Systems</h3><p><strong>V. S. Donge</strong>, B. Lian, F. L. Lewis, A. Davoudi · IEEE Transactions on Cybernetics</p></div>
+          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Data-Efficient Reinforcement Learning paper">Cite</button><a class="pub-link" href="https://ieeexplore.ieee.org/document/10302347" target="_blank" rel="noopener" aria-label="Open Data-Efficient Reinforcement Learning paper">View paper</a></div>
         </article>
         <article class="publication-item reveal" data-type="journal" data-search="2024 distributed minmax strategy multiplayer games stability robustness algorithms ieee tnnls">
-          <div class="pub-year">2024</div><div class="pub-main"><span class="pub-type">Journal</span><h3>Distributed Minmax Strategy for Multiplayer Games: Stability, Robustness, and Algorithms</h3><p>B. Lian, V. S. Donge, W. Xue, F. L. Lewis, A. Davoudi · IEEE TNNLS</p></div><a class="pub-link" href="https://ieeexplore.ieee.org/document/9933469" target="_blank" rel="noopener" aria-label="Open Distributed Minmax Strategy paper">View paper</a>
+          <div class="pub-year">2024</div>
+          <div class="pub-main"><span class="pub-type">Journal</span><h3>Distributed Minmax Strategy for Multiplayer Games: Stability, Robustness, and Algorithms</h3><p>B. Lian, <strong>V. S. Donge</strong>, W. Xue, F. L. Lewis, A. Davoudi · IEEE TNNLS</p></div>
+          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Distributed Minmax Strategy paper">Cite</button><a class="pub-link" href="https://ieeexplore.ieee.org/document/9933469" target="_blank" rel="noopener" aria-label="Open Distributed Minmax Strategy paper">View paper</a></div>
         </article>
         <article class="publication-item reveal" data-type="journal" data-search="2024 data driven inverse reinforcement learning control linear multiplayer games ieee tnnls">
-          <div class="pub-year">2024</div><div class="pub-main"><span class="pub-type">Journal</span><h3>Data-Driven Inverse Reinforcement Learning Control for Linear Multiplayer Games</h3><p>B. Lian, V. S. Donge, F. L. Lewis, T. Chai, A. Davoudi · IEEE TNNLS</p></div><a class="pub-link" href="https://ieeexplore.ieee.org/document/9815022" target="_blank" rel="noopener" aria-label="Open Data-Driven Inverse Reinforcement Learning paper">View paper</a>
+          <div class="pub-year">2024</div>
+          <div class="pub-main"><span class="pub-type">Journal</span><h3>Data-Driven Inverse Reinforcement Learning Control for Linear Multiplayer Games</h3><p>B. Lian, <strong>V. S. Donge</strong>, F. L. Lewis, T. Chai, A. Davoudi · IEEE TNNLS</p></div>
+          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Data-Driven Inverse Reinforcement Learning paper">Cite</button><a class="pub-link" href="https://ieeexplore.ieee.org/document/9815022" target="_blank" rel="noopener" aria-label="Open Data-Driven Inverse Reinforcement Learning paper">View paper</a></div>
         </article>
         <article class="publication-item reveal" data-type="journal" data-search="2023 accelerated reinforcement learning dynamic mode decomposition ieee tcns">
-          <div class="pub-year">2023</div><div class="pub-main"><span class="pub-type">Journal</span><h3>Accelerated Reinforcement Learning Via Dynamic Mode Decomposition</h3><p>V. S. Donge, B. Lian, F. L. Lewis, A. Davoudi · IEEE TCNS</p></div><a class="pub-link" href="https://ieeexplore.ieee.org/document/10076803" target="_blank" rel="noopener" aria-label="Open Accelerated Reinforcement Learning paper">View paper</a>
+          <div class="pub-year">2023</div>
+          <div class="pub-main"><span class="pub-type">Journal</span><h3>Accelerated Reinforcement Learning Via Dynamic Mode Decomposition</h3><p><strong>V. S. Donge</strong>, B. Lian, F. L. Lewis, A. Davoudi · IEEE TCNS</p></div>
+          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Accelerated Reinforcement Learning paper">Cite</button><a class="pub-link" href="https://ieeexplore.ieee.org/document/10076803" target="_blank" rel="noopener" aria-label="Open Accelerated Reinforcement Learning paper">View paper</a></div>
         </article>
         <article class="publication-item reveal" data-type="journal" data-search="2023 multiagent graphical games inverse reinforcement learning ieee tcns">
-          <div class="pub-year">2023</div><div class="pub-main"><span class="pub-type">Journal</span><h3>Multiagent Graphical Games With Inverse Reinforcement Learning</h3><p>V. S. Donge, B. Lian, F. L. Lewis, A. Davoudi · IEEE TCNS</p></div><a class="pub-link" href="https://ieeexplore.ieee.org/document/9905980" target="_blank" rel="noopener" aria-label="Open Multiagent Graphical Games paper">View paper</a>
+          <div class="pub-year">2023</div>
+          <div class="pub-main"><span class="pub-type">Journal</span><h3>Multiagent Graphical Games With Inverse Reinforcement Learning</h3><p><strong>V. S. Donge</strong>, B. Lian, F. L. Lewis, A. Davoudi · IEEE TCNS</p></div>
+          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Multiagent Graphical Games paper">Cite</button><a class="pub-link" href="https://ieeexplore.ieee.org/document/9905980" target="_blank" rel="noopener" aria-label="Open Multiagent Graphical Games paper">View paper</a></div>
         </article>
         <article class="publication-item reveal" data-type="conference" data-search="2022 inverse reinforcement learning control linear multiplayer games ieee cdc">
-          <div class="pub-year">2022</div><div class="pub-main"><span class="pub-type">Conference</span><h3>Inverse Reinforcement Learning Control for Linear Multiplayer Games</h3><p>B. Lian, V. S. Donge, F. L. Lewis, T. Chai, A. Davoudi · IEEE CDC</p></div><a class="pub-link" href="https://ieeexplore.ieee.org/abstract/document/9992683" target="_blank" rel="noopener" aria-label="Open Inverse Reinforcement Learning Control paper">View paper</a>
+          <div class="pub-year">2022</div>
+          <div class="pub-main"><span class="pub-type">Conference</span><h3>Inverse Reinforcement Learning Control for Linear Multiplayer Games</h3><p>B. Lian, <strong>V. S. Donge</strong>, F. L. Lewis, T. Chai, A. Davoudi · IEEE CDC</p></div>
+          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Inverse Reinforcement Learning Control paper">Cite</button><a class="pub-link" href="https://ieeexplore.ieee.org/abstract/document/9992683" target="_blank" rel="noopener" aria-label="Open Inverse Reinforcement Learning Control paper">View paper</a></div>
         </article>
         <article class="publication-item reveal" data-type="conference" data-search="2020 robust path integral control stochastic differential games ieee med">
-          <div class="pub-year">2020</div><div class="pub-main"><span class="pub-type">Conference</span><h3>Robust Path Integral Control on Stochastic Differential Games</h3><p>V. S. Donge, P. Akshay, S. Kharade, S. R. Wagh, N. M. Singh · IEEE MED</p></div><a class="pub-link" href="https://doi.org/10.1109/MED48518.2020.9183351" target="_blank" rel="noopener" aria-label="Open Robust Path Integral Control paper">View paper</a>
+          <div class="pub-year">2020</div>
+          <div class="pub-main"><span class="pub-type">Conference</span><h3>Robust Path Integral Control on Stochastic Differential Games</h3><p><strong>V. S. Donge</strong>, P. Akshay, S. Kharade, S. R. Wagh, N. M. Singh · IEEE MED</p></div>
+          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Robust Path Integral Control paper">Cite</button><a class="pub-link" href="https://doi.org/10.1109/MED48518.2020.9183351" target="_blank" rel="noopener" aria-label="Open Robust Path Integral Control paper">View paper</a></div>
         </article>
         <article class="publication-item reveal" data-type="conference" data-search="2020 hamiltonian monte carlo path integral stochastic optimal control ieee med">
-          <div class="pub-year">2020</div><div class="pub-main"><span class="pub-type">Conference</span><h3>Hamiltonian Monte Carlo Based Path Integral for Stochastic Optimal Control</h3><p>P. Akshay, V. S. Donge, S. Kharade, S. R. Wagh, N. M. Singh · IEEE MED</p></div><a class="pub-link" href="https://doi.org/10.1109/MED48522.2020.9167383" target="_blank" rel="noopener" aria-label="Open Hamiltonian Monte Carlo paper">View paper</a>
+          <div class="pub-year">2020</div>
+          <div class="pub-main"><span class="pub-type">Conference</span><h3>Hamiltonian Monte Carlo Based Path Integral for Stochastic Optimal Control</h3><p>P. Akshay, <strong>V. S. Donge</strong>, S. Kharade, S. R. Wagh, N. M. Singh · IEEE MED</p></div>
+          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Hamiltonian Monte Carlo paper">Cite</button><a class="pub-link" href="https://doi.org/10.1109/MED48522.2020.9167383" target="_blank" rel="noopener" aria-label="Open Hamiltonian Monte Carlo paper">View paper</a></div>
         </article>
         <article class="publication-item reveal" data-type="conference" data-search="2020 adaptive dynamic programming optimal synchronization kuramoto oscillator american control conference acc">
-          <div class="pub-year">2020</div><div class="pub-main"><span class="pub-type">Conference</span><h3>Adaptive Dynamic Programming for Optimal Synchronization of Kuramoto Oscillator</h3><p>V. S. Donge, K. Shalini, S. Kharade, N. M. Singh · American Control Conference</p></div><a class="pub-link" href="https://doi.org/10.23919/ACC45564.2020.9147434" target="_blank" rel="noopener" aria-label="Open Adaptive Dynamic Programming paper">View paper</a>
+          <div class="pub-year">2020</div>
+          <div class="pub-main"><span class="pub-type">Conference</span><h3>Adaptive Dynamic Programming for Optimal Synchronization of Kuramoto Oscillator</h3><p><strong>V. S. Donge</strong>, K. Shalini, S. Kharade, N. M. Singh · American Control Conference</p></div>
+          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Adaptive Dynamic Programming paper">Cite</button><a class="pub-link" href="https://doi.org/10.23919/ACC45564.2020.9147434" target="_blank" rel="noopener" aria-label="Open Adaptive Dynamic Programming paper">View paper</a></div>
         </article>
         <article class="publication-item reveal" data-type="conference" data-search="2020 on policy approximate dynamic programming optimal control nonlinear systems codit">
-          <div class="pub-year">2020</div><div class="pub-main"><span class="pub-type">Conference</span><h3>On-Policy Approximate Dynamic Programming for Optimal Control of Nonlinear Systems</h3><p>K. Shalini, V. S. Donge, S. Kharade · IEEE CoDIT</p></div><a class="pub-link" href="https://doi.org/10.1109/CODIT49905.2020.9263879" target="_blank" rel="noopener" aria-label="Open On-Policy Approximate Dynamic Programming paper">View paper</a>
+          <div class="pub-year">2020</div>
+          <div class="pub-main"><span class="pub-type">Conference</span><h3>On-Policy Approximate Dynamic Programming for Optimal Control of Nonlinear Systems</h3><p>K. Shalini, <strong>V. S. Donge</strong>, S. Kharade · IEEE CoDIT</p></div>
+          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for On-Policy Approximate Dynamic Programming paper">Cite</button><a class="pub-link" href="https://doi.org/10.1109/CODIT49905.2020.9263879" target="_blank" rel="noopener" aria-label="Open On-Policy Approximate Dynamic Programming paper">View paper</a></div>
         </article>
         <article class="publication-item reveal" data-type="conference" data-search="2020 actor critic algorithm optimal synchronization kuramoto oscillator codit">
-          <div class="pub-year">2020</div><div class="pub-main"><span class="pub-type">Conference</span><h3>Actor-Critic Algorithm for Optimal Synchronization of Kuramoto Oscillator</h3><p>V. S. Donge, K. Shalini, S. Kharade · IEEE CoDIT</p></div><a class="pub-link" href="https://doi.org/10.1109/CODIT49905.2020.9263785" target="_blank" rel="noopener" aria-label="Open Actor-Critic Algorithm paper">View paper</a>
+          <div class="pub-year">2020</div>
+          <div class="pub-main"><span class="pub-type">Conference</span><h3>Actor-Critic Algorithm for Optimal Synchronization of Kuramoto Oscillator</h3><p><strong>V. S. Donge</strong>, K. Shalini, S. Kharade · IEEE CoDIT</p></div>
+          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Actor-Critic Algorithm paper">Cite</button><a class="pub-link" href="https://doi.org/10.1109/CODIT49905.2020.9263785" target="_blank" rel="noopener" aria-label="Open Actor-Critic Algorithm paper">View paper</a></div>
         </article>
         <article class="publication-item reveal" data-type="dissertation" data-search="2023 phd dissertation learning control complex multiagent systems university texas arlington">
-          <div class="pub-year">2023</div><div class="pub-main"><span class="pub-type">Dissertation</span><h3>Learning and Control for Complex Multiagent Systems</h3><p>V. S. Donge · The University of Texas at Arlington</p></div><a class="pub-link" href="https://rc.library.uta.edu/uta-ir/handle/10106/31336" target="_blank" rel="noopener" aria-label="Open doctoral dissertation">View thesis</a>
+          <div class="pub-year">2023</div>
+          <div class="pub-main"><span class="pub-type">Dissertation</span><h3>Learning and Control for Complex Multiagent Systems</h3><p><strong>V. S. Donge</strong> · The University of Texas at Arlington</p></div>
+          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for doctoral dissertation">Cite</button><a class="pub-link" href="https://rc.library.uta.edu/uta-ir/handle/10106/31336" target="_blank" rel="noopener" aria-label="Open doctoral dissertation">View thesis</a></div>
         </article>
         <p class="no-results" hidden>No publications match that search.</p>
       </div>
@@ -254,14 +348,14 @@
           <div class="timeline-date">2018 — 2020</div><div class="timeline-dot"></div><div class="timeline-card"><span>M.Tech. · Electrical Engineering</span><h3>VJTI Mumbai</h3><p>Stochastic optimal control, path integral control, and reinforcement learning · First rank in the program.</p></div>
         </article>
         <article class="timeline-item reveal">
-          <div class="timeline-date">2013 — 2016</div><div class="timeline-dot"></div><div class="timeline-card"><span>B.E. · Electrical, Electronics & Power</span><h3>Government College of Engineering, Aurangabad</h3><p>Built a foundation in electrical systems, power engineering, and control.</p></div>
+          <div class="timeline-date">2013 — 2016</div><div class="timeline-dot"></div><div class="timeline-card"><span>B.E. · Electrical, Electronics &amp; Power</span><h3>Government College of Engineering, Aurangabad</h3><p>Built a foundation in electrical systems, power engineering, and control.</p></div>
         </article>
       </div>
     </section>
 
     <section class="section recognition-section" aria-labelledby="recognition-title">
       <div class="section-heading compact reveal">
-        <p class="eyebrow"><span></span> Recognition & service</p>
+        <p class="eyebrow"><span></span> Recognition &amp; service</p>
         <h2 id="recognition-title">Contributing to the field beyond the lab.</h2>
       </div>
       <div class="recognition-grid">
@@ -298,7 +392,7 @@
   </main>
 
   <footer class="site-footer">
-    <div><span class="brand-mark small">VD</span><p>AI, control & energy systems.<br>Oak Ridge, Tennessee.</p></div>
+    <div><span class="brand-mark small">VD</span><p>AI, control &amp; energy systems.<br>Oak Ridge, Tennessee.</p></div>
     <div class="footer-links"><a href="https://www.webofscience.com/wos/author/record/AFN-3353-2022" target="_blank" rel="noopener">Web of Science</a><a href="https://www.researchgate.net/profile/Vrushabh-Donge" target="_blank" rel="noopener">ResearchGate</a><a href="assets/vrushabh-donge-cv.pdf" target="_blank" rel="noopener">CV</a></div>
     <p class="copyright">© <span data-year></span> Vrushabh Donge</p>
   </footer>
