@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Vrushabh Donge — Research Blog</title>
+    <link>https://vrushabhd1.github.io/blogs/</link>
+    <description>Essays and technical notes on grid modernization, learning-based control, and power-electronics reliability.</description>
+    <language>en-us</language>
+  </channel>
+</rss>

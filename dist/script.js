@@ -294,6 +294,101 @@ document.querySelectorAll('[data-copy-cite]').forEach((button) => {
   });
 });
 
+// Blog Hub filter and search
+const blogFilterButtons = [...document.querySelectorAll('[data-blog-filter]')];
+const blogCards = [...document.querySelectorAll('.blog-card')];
+const blogSearch = document.querySelector('#blog-search');
+const blogEmpty = document.querySelector('[data-blog-empty]');
+let activeBlogFilter = 'all';
+
+function updateBlogs() {
+  const query = blogSearch?.value.trim().toLowerCase() || '';
+  let visibleCount = 0;
+
+  blogCards.forEach((card) => {
+    const tags = (card.dataset.tags || '').split('|').filter(Boolean);
+    const matchesTag = activeBlogFilter === 'all' || tags.includes(activeBlogFilter);
+    const matchesSearch = !query || (card.dataset.search || '').includes(query) || card.textContent.toLowerCase().includes(query);
+    const isVisible = matchesTag && matchesSearch;
+    card.hidden = !isVisible;
+    if (isVisible) visibleCount += 1;
+  });
+
+  if (blogEmpty) blogEmpty.hidden = visibleCount !== 0;
+}
+
+blogFilterButtons.forEach((button) => button.addEventListener('click', () => {
+  activeBlogFilter = button.dataset.blogFilter || 'all';
+  blogFilterButtons.forEach((item) => {
+    const active = item === button;
+    item.classList.toggle('active', active);
+    item.setAttribute('aria-pressed', String(active));
+  });
+  updateBlogs();
+}));
+
+blogSearch?.addEventListener('input', updateBlogs);
+
+// Sticky Table of Contents scroll-spy on article pages
+const tocLinks = [...document.querySelectorAll('[data-toc] a[href^="#"]')];
+if (tocLinks.length) {
+  const tocEntries = tocLinks
+    .map((link) => {
+      const target = document.getElementById(link.getAttribute('href').slice(1));
+      return target ? { link, target } : null;
+    })
+    .filter(Boolean);
+
+  let tocTicking = false;
+  const updateToc = () => {
+    tocTicking = false;
+    const probe = window.scrollY + 140;
+    let current = tocEntries[0] || null;
+    for (const entry of tocEntries) {
+      if (entry.target.offsetTop <= probe) current = entry;
+    }
+    tocEntries.forEach(({ link }) => link.classList.toggle('is-active', current?.link === link));
+  };
+
+  updateToc();
+  window.addEventListener('scroll', () => {
+    if (tocTicking) return;
+    tocTicking = true;
+    window.requestAnimationFrame(updateToc);
+  }, { passive: true });
+}
+
+// One-click code block copy
+document.querySelectorAll('[data-copy-code]').forEach((button) => {
+  button.addEventListener('click', async () => {
+    const code = button.closest('.code-block')?.querySelector('pre code')?.textContent || '';
+    if (!code) return;
+    try {
+      await navigator.clipboard.writeText(code);
+      button.classList.add('copied');
+      button.textContent = 'Copied';
+      window.setTimeout(() => {
+        button.classList.remove('copied');
+        button.textContent = 'Copy';
+      }, 1600);
+    } catch {}
+  });
+});
+
+// Copy canonical article URL
+document.querySelectorAll('[data-copy-url]').forEach((button) => {
+  button.addEventListener('click', async () => {
+    const canonical = document.querySelector('link[rel="canonical"]')?.href || window.location.href;
+    try {
+      await navigator.clipboard.writeText(canonical);
+      button.textContent = 'Link copied';
+      window.setTimeout(() => {
+        button.textContent = 'Copy link';
+      }, 1800);
+    } catch {}
+  });
+});
+
 document.querySelectorAll('[data-year]').forEach((element) => {
   element.textContent = new Date().getFullYear();
 });
