@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 520" role="img" aria-labelledby="map-title map-desc">
+  <title id="map-title">Architectural parallel between a computer and the physical world</title>
+  <desc id="map-desc">Comparison showing CPU and GPU cores matching data centers, RAM and storage matching cloud and edge state, system buses matching fiber and sensor networks, VRMs and cooling matching the electric grid and storage, and the OS matching closed-loop control.</desc>
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071711"/>
+      <stop offset="100%" stop-color="#0b2119"/>
+    </linearGradient>
+    <linearGradient id="arrow-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#52e5d6"/>
+      <stop offset="100%" stop-color="#bdff50"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="840" height="520" rx="18" fill="url(#bg-grad)"/>
+  <rect x="1" y="1" width="838" height="518" rx="17" fill="none" stroke="rgba(205,231,218,0.18)"/>
+
+  <!-- Header -->
+  <text x="32" y="34" fill="#52e5d6" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4">ARCHITECTURAL PARALLEL · SILICON BOARD VS. PLANETARY SCALE</text>
+  <line x1="32" y1="48" x2="808" y2="48" stroke="rgba(205,231,218,0.14)"/>
+
+  <!-- Column headers -->
+  <text x="195" y="76" text-anchor="middle" fill="#9cb2a7" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2">INSIDE A COMPUTER</text>
+  <text x="645" y="76" text-anchor="middle" fill="#bdff50" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2">ACROSS THE PHYSICAL WORLD</text>
+
+  <!-- Row 1: Compute -->
+  <rect x="32" y="92" width="326" height="68" rx="12" fill="#0d241c" stroke="rgba(82,229,214,0.35)"/>
+  <text x="52" y="119" fill="#f3f7ef" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="16" font-weight="700">CPU &amp; GPU Cores</text>
+  <text x="52" y="142" fill="#9cb2a7" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12.5">Dense logic &amp; parallel computation</text>
+
+  <line x1="370" y1="126" x2="470" y2="126" stroke="url(#arrow-grad)" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="420" cy="126" r="14" fill="#0d241c" stroke="#bdff50" stroke-width="1.5"/>
+  <text x="420" y="131" text-anchor="middle" fill="#bdff50" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700">⇄</text>
+
+  <rect x="482" y="92" width="326" height="68" rx="12" fill="#102b21" stroke="rgba(189,255,80,0.45)"/>
+  <text x="502" y="119" fill="#bdff50" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="16" font-weight="700">Hyperscale Data Centers</text>
+  <text x="502" y="142" fill="#c9dad1" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12.5">Regional MW–GW compute clusters</text>
+
+  <!-- Row 2: Memory -->
+  <rect x="32" y="174" width="326" height="68" rx="12" fill="#0d241c" stroke="rgba(205,231,218,0.2)"/>
+  <text x="52" y="201" fill="#f3f7ef" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="16" font-weight="700">RAM &amp; Solid-State Storage</text>
+  <text x="52" y="224" fill="#9cb2a7" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12.5">Fast working state &amp; persistent memory</text>
+
+  <line x1="370" y1="208" x2="470" y2="208" stroke="url(#arrow-grad)" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="420" cy="208" r="14" fill="#0d241c" stroke="#52e5d6" stroke-width="1.5"/>
+  <text x="420" y="213" text-anchor="middle" fill="#52e5d6" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700">⇄</text>
+
+  <rect x="482" y="174" width="326" height="68" rx="12" fill="#0d241c" stroke="rgba(82,229,214,0.35)"/>
+  <text x="502" y="201" fill="#f3f7ef" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="16" font-weight="700">Cloud &amp; Edge State</text>
+  <text x="502" y="224" fill="#9cb2a7" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12.5">Live telemetry caches &amp; digital twins</text>
+
+  <!-- Row 3: Bus & I/O -->
+  <rect x="32" y="256" width="326" height="68" rx="12" fill="#0d241c" stroke="rgba(205,231,218,0.2)"/>
+  <text x="52" y="283" fill="#f3f7ef" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="16" font-weight="700">System Bus &amp; I/O Ports</text>
+  <text x="52" y="306" fill="#9cb2a7" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12.5">PCIe lanes, sensors &amp; actuators</text>
+
+  <line x1="370" y1="290" x2="470" y2="290" stroke="url(#arrow-grad)" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="420" cy="290" r="14" fill="#0d241c" stroke="#52e5d6" stroke-width="1.5"/>
+  <text x="420" y="295" text-anchor="middle" fill="#52e5d6" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700">⇄</text>
+
+  <rect x="482" y="256" width="326" height="68" rx="12" fill="#0d241c" stroke="rgba(82,229,214,0.35)"/>
+  <text x="502" y="283" fill="#f3f7ef" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="16" font-weight="700">Fiber, 5G &amp; Field Sensors</text>
+  <text x="502" y="306" fill="#9cb2a7" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12.5">PMUs, smart meters, EVs &amp; drives</text>
+
+  <!-- Row 4: Power & Cooling -->
+  <rect x="32" y="338" width="326" height="68" rx="12" fill="#0d241c" stroke="rgba(255,149,89,0.4)"/>
+  <text x="52" y="365" fill="#f3f7ef" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="16" font-weight="700">VRM, Power Rails &amp; Heatsinks</text>
+  <text x="52" y="388" fill="#9cb2a7" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12.5">Voltage regulation &amp; thermal limits</text>
+
+  <line x1="370" y1="372" x2="470" y2="372" stroke="url(#arrow-grad)" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="420" cy="372" r="14" fill="#0d241c" stroke="#ff9559" stroke-width="1.5"/>
+  <text x="420" y="377" text-anchor="middle" fill="#ff9559" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700">⇄</text>
+
+  <rect x="482" y="338" width="326" height="68" rx="12" fill="#18221c" stroke="rgba(255,149,89,0.55)"/>
+  <text x="502" y="365" fill="#ffb387" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="16" font-weight="700">Electric Grid, Inverters &amp; Storage</text>
+  <text x="502" y="388" fill="#c9dad1" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12.5">Bulk power delivery &amp; thermal cooling</text>
+
+  <!-- Row 5: OS -->
+  <rect x="32" y="420" width="326" height="68" rx="12" fill="#0d241c" stroke="rgba(205,231,218,0.2)"/>
+  <text x="52" y="447" fill="#f3f7ef" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="16" font-weight="700">OS Kernel &amp; Scheduler</text>
+  <text x="52" y="470" fill="#9cb2a7" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12.5">Task orchestration &amp; fault protection</text>
+
+  <line x1="370" y1="454" x2="470" y2="454" stroke="url(#arrow-grad)" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="420" cy="454" r="14" fill="#0d241c" stroke="#bdff50" stroke-width="1.5"/>
+  <text x="420" y="459" text-anchor="middle" fill="#bdff50" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700">⇄</text>
+
+  <rect x="482" y="420" width="326" height="68" rx="12" fill="#102b21" stroke="rgba(189,255,80,0.45)"/>
+  <text x="502" y="447" fill="#bdff50" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="16" font-weight="700">Closed-Loop Control &amp; Health</text>
+  <text x="502" y="470" fill="#c9dad1" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="12.5">Real-time dispatch &amp; reliability bounds</text>
+</svg>

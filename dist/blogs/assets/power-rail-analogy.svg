@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 360" role="img" aria-labelledby="rail-title rail-desc">
+  <title id="rail-title">Power delivery parallel between a motherboard VRM and the electric grid</title>
+  <desc id="rail-desc">Top row shows motherboard power supply, multiphase VRM, decoupling capacitors, and CPU or GPU die. Bottom row shows bulk generation, substations and inverters, grid battery storage, and data centers and feeders.</desc>
+  <defs>
+    <linearGradient id="rail-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071711"/>
+      <stop offset="100%" stop-color="#0c2019"/>
+    </linearGradient>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#52e5d6"/>
+    </marker>
+    <marker id="arrow-lime" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#bdff50"/>
+    </marker>
+  </defs>
+
+  <rect width="840" height="360" rx="18" fill="url(#rail-bg)"/>
+  <rect x="1" y="1" width="838" height="358" rx="17" fill="none" stroke="rgba(205,231,218,0.18)"/>
+
+  <!-- Header -->
+  <text x="32" y="34" fill="#52e5d6" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4">POWER DELIVERY PARALLEL · HOLDING VOLTAGE STEADY UNDER STEP LOADS</text>
+  <line x1="32" y1="48" x2="808" y2="48" stroke="rgba(205,231,218,0.14)"/>
+
+  <!-- Top Track: Motherboard -->
+  <text x="32" y="74" fill="#9cb2a7" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1">MOTHERBOARD POWER RAIL · MICROSECOND RESPONSE</text>
+
+  <rect x="32" y="88" width="166" height="68" rx="11" fill="#0e241c" stroke="rgba(205,231,218,0.24)"/>
+  <text x="115" y="116" text-anchor="middle" fill="#f3f7ef" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="14.5" font-weight="700">Power Supply</text>
+  <text x="115" y="138" text-anchor="middle" fill="#9cb2a7" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5">12V DC Input</text>
+
+  <line x1="198" y1="122" x2="228" y2="122" stroke="#52e5d6" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+
+  <rect x="234" y="88" width="166" height="68" rx="11" fill="#0e241c" stroke="rgba(82,229,214,0.4)"/>
+  <text x="317" y="116" text-anchor="middle" fill="#f3f7ef" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="14.5" font-weight="700">Multiphase VRM</text>
+  <text x="317" y="138" text-anchor="middle" fill="#52e5d6" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5">Fast Switching</text>
+
+  <line x1="400" y1="122" x2="430" y2="122" stroke="#52e5d6" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+
+  <rect x="436" y="88" width="166" height="68" rx="11" fill="#0e241c" stroke="rgba(82,229,214,0.4)"/>
+  <text x="519" y="116" text-anchor="middle" fill="#f3f7ef" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="14.5" font-weight="700">Decoupling Caps</text>
+  <text x="519" y="138" text-anchor="middle" fill="#9cb2a7" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5">Local Energy Buffer</text>
+
+  <line x1="602" y1="122" x2="632" y2="122" stroke="#52e5d6" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+
+  <rect x="638" y="88" width="170" height="68" rx="11" fill="#102b21" stroke="rgba(189,255,80,0.55)"/>
+  <text x="723" y="116" text-anchor="middle" fill="#bdff50" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="14.5" font-weight="700">CPU / GPU Die</text>
+  <text x="723" y="138" text-anchor="middle" fill="#d9e7df" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5">0.8V ±2% Band</text>
+
+  <!-- Vertical Mapping Indicators -->
+  <line x1="115" y1="160" x2="115" y2="198" stroke="rgba(205,231,218,0.22)" stroke-dasharray="3 4"/>
+  <line x1="317" y1="160" x2="317" y2="198" stroke="rgba(82,229,214,0.35)" stroke-dasharray="3 4"/>
+  <line x1="519" y1="160" x2="519" y2="198" stroke="rgba(82,229,214,0.35)" stroke-dasharray="3 4"/>
+  <line x1="723" y1="160" x2="723" y2="198" stroke="rgba(189,255,80,0.45)" stroke-dasharray="3 4"/>
+
+  <!-- Bottom Track: Planetary Grid -->
+  <text x="32" y="192" fill="#bdff50" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1">PLANETARY POWER RAIL · MILLISECOND TO SECOND RESPONSE</text>
+
+  <rect x="32" y="206" width="166" height="68" rx="11" fill="#0e241c" stroke="rgba(205,231,218,0.24)"/>
+  <text x="115" y="234" text-anchor="middle" fill="#f3f7ef" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="14.5" font-weight="700">Bulk Generation</text>
+  <text x="115" y="256" text-anchor="middle" fill="#9cb2a7" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5">Thermal, Hydro, Solar</text>
+
+  <line x1="198" y1="240" x2="228" y2="240" stroke="#bdff50" stroke-width="2" marker-end="url(#arrow-lime)"/>
+
+  <rect x="234" y="206" width="166" height="68" rx="11" fill="#0e241c" stroke="rgba(189,255,80,0.45)"/>
+  <text x="317" y="234" text-anchor="middle" fill="#f3f7ef" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="14.5" font-weight="700">Substations &amp; Inverters</text>
+  <text x="317" y="256" text-anchor="middle" fill="#bdff50" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5">Power Conversion</text>
+
+  <line x1="400" y1="240" x2="430" y2="240" stroke="#bdff50" stroke-width="2" marker-end="url(#arrow-lime)"/>
+
+  <rect x="436" y="206" width="166" height="68" rx="11" fill="#0e241c" stroke="rgba(189,255,80,0.45)"/>
+  <text x="519" y="234" text-anchor="middle" fill="#f3f7ef" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="14.5" font-weight="700">Grid Battery Storage</text>
+  <text x="519" y="256" text-anchor="middle" fill="#9cb2a7" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5">Fast MW Buffering</text>
+
+  <line x1="602" y1="240" x2="632" y2="240" stroke="#bdff50" stroke-width="2" marker-end="url(#arrow-lime)"/>
+
+  <rect x="638" y="206" width="170" height="68" rx="11" fill="#18221c" stroke="rgba(255,149,89,0.6)"/>
+  <text x="723" y="234" text-anchor="middle" fill="#ffb387" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="14.5" font-weight="700">Data Centers &amp; Loads</text>
+  <text x="723" y="256" text-anchor="middle" fill="#d9e7df" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5">0.95–1.05 p.u. Band</text>
+
+  <!-- Bottom Takeaway Bar -->
+  <rect x="32" y="294" width="776" height="42" rx="10" fill="rgba(189,255,80,0.08)" stroke="rgba(189,255,80,0.28)"/>
+  <text x="420" y="320" text-anchor="middle" fill="#d9e7df" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="13" font-weight="600">Same physics at 10⁹× scale: switching regulators, local storage, and feedback prevent voltage collapse when compute spikes.</text>
+</svg>

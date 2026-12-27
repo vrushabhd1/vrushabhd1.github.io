@@ -588,8 +588,8 @@ h1, h2, h3 { margin-top: 0; font-family: var(--display); letter-spacing: -.032em
 .callout-warning .callout-title { color: var(--orange); }
 .callout p:last-child { margin-bottom: 0; }
 .prose :not(pre) > code { padding: .16rem .42rem; border: 1px solid var(--line); border-radius: 6px; background: var(--card-bg); color: var(--text-main); font-family: var(--mono); font-size: .86em; }
-.post-figure { margin: 1.8rem 0; }
-.post-figure img { border-radius: 14px; border: 1px solid var(--line); }
+.post-figure { margin: 2rem 0; }
+.post-figure img { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); box-shadow: 0 18px 44px rgba(0,0,0,.14); }
 .post-figure figcaption { margin-top: 10px; color: var(--text-muted); font-size: .84rem; text-align: center; }
 .table-wrap { margin: 1.6rem 0; overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; }
 .prose table { width: 100%; border-collapse: collapse; font-size: .9rem; }

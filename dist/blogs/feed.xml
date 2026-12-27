@@ -5,5 +5,12 @@
     <link>https://vrushabhd1.github.io/blogs/</link>
     <description>Essays and technical notes on grid modernization, learning-based control, and power-electronics reliability.</description>
     <language>en-us</language>
+    <item>
+      <title>The World Is Becoming a Computer</title>
+      <link>https://vrushabhd1.github.io/blogs/world-is-becoming-a-computer/</link>
+      <guid>https://vrushabhd1.github.io/blogs/world-is-becoming-a-computer/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Zoom out from a motherboard and look at the modern world: hyperscale data centers act as CPU/GPU cores, fiber networks form the system bus, and the electric grid is the power rail holding the whole machine together.</description>
+    </item>
   </channel>
 </rss>

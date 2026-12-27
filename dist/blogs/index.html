@@ -76,16 +76,24 @@
         </div>
       </div>
 
-      <div class="blog-empty-state reveal">
-        <p class="case-meta">Coming soon</p>
-        <h2>First articles are in preparation.</h2>
-        <p>This space will collect field notes, walkthroughs, and research perspectives on distribution grid coordination, learning-based control, and power-electronics reliability.</p>
-        <ul class="tag-list" aria-label="Upcoming topics">
-          <li>Grid Modernization</li>
-          <li>Learning-Based Control</li>
-          <li>Power-Electronics Reliability</li>
-          <li>Systems Perspective</li>
-        </ul>
+      <div class="blog-tools reveal">
+        <div class="filter-group" role="group" aria-label="Filter articles by topic">
+          <button class="filter-button active" type="button" data-blog-filter="all" aria-pressed="true">All <span>1</span></button><button class="filter-button" type="button" data-blog-filter="control" aria-pressed="false">Control <span>1</span></button><button class="filter-button" type="button" data-blog-filter="grid modernization" aria-pressed="false">Grid Modernization <span>1</span></button><button class="filter-button" type="button" data-blog-filter="perspective" aria-pressed="false">Perspective <span>1</span></button>
+        </div>
+        <label class="publication-search"><span class="sr-only">Search articles</span><input type="search" id="blog-search" placeholder="Search title, topic, or keyword"><i aria-hidden="true"></i></label>
+      </div>
+
+      <div class="blog-list" aria-live="polite">
+        <article class="blog-card reveal" data-tags="perspective|grid modernization|control" data-search="the world is becoming a computer zoom out from a motherboard and look at the modern world: hyperscale data centers act as cpu/gpu cores, fiber networks form the system bus, and the electric grid is the power rail holding the whole machine together. perspective grid modernization control dec 27, 2026">
+          <div class="blog-meta"><span>Dec 27, 2026</span><span>5 min read</span></div>
+          <h2><a href="world-is-becoming-a-computer/">The World Is Becoming a Computer</a></h2>
+          <p>Zoom out from a motherboard and look at the modern world: hyperscale data centers act as CPU/GPU cores, fiber networks form the system bus, and the electric grid is the power rail holding the whole machine together.</p>
+          <div class="blog-card-foot">
+            <ul class="blog-tags" aria-label="Topics"><li>Perspective</li><li>Grid Modernization</li><li>Control</li></ul>
+            <a class="blog-read-link" href="world-is-becoming-a-computer/">Read article →</a>
+          </div>
+        </article>
+        <p class="no-results" data-blog-empty hidden>No articles match that search.</p>
       </div>
     </section>
   </main>
