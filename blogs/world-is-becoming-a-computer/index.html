@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zoom out from a motherboard and look at the modern world: hyperscale data centers act as CPU/GPU cores, fiber networks form the system bus, and the electric grid is the power rail holding the whole machine together.">
+  <meta name="theme-color" content="#06140f">
+  <link rel="canonical" href="https://vrushabhd1.github.io/blogs/world-is-becoming-a-computer/">
+  <meta property="og:title" content="The World Is Becoming a Computer — Vrushabh Donge">
+  <meta property="og:description" content="Zoom out from a motherboard and look at the modern world: hyperscale data centers act as CPU/GPU cores, fiber networks form the system bus, and the electric grid is the power rail holding the whole machine together.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://vrushabhd1.github.io/blogs/world-is-becoming-a-computer/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('vd-theme');
+        const theme = saved === 'light' ? 'light' : 'dark';
+        document.documentElement.dataset.theme = theme;
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#f5f8f2' : '#06140f');
+      } catch {}
+    })();
+  </script>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../script.js" defer></script>
+  <title>The World Is Becoming a Computer — Vrushabh Donge</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
+    <a class="brand" href="../../" aria-label="Vrushabh Donge, home">
+      <span class="brand-mark">VD</span>
+      <span class="brand-copy"><strong>Vrushabh Donge</strong><small>Research portfolio</small></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+      <a href="../../research/">Research &amp; Work</a>
+      <a href="../../publications/">Publications</a>
+      <a href="../../journey/">Journey</a>
+      <a href="../" class="is-active">Blogs</a>
+      <a class="nav-contact" href="../../connect/">Connect</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" aria-pressed="false" title="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+        </svg>
+      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span><span class="sr-only">Open navigation</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="section article-section" aria-labelledby="article-title">
+      <header class="article-header reveal">
+        <a class="article-back" href="../">← All articles</a>
+        <div class="blog-meta">
+          <time datetime="2026-12-27">Dec 27, 2026</time>
+          <span>5 min read</span>
+          
+        </div>
+        <h1 id="article-title">The World Is Becoming a Computer</h1>
+        <p class="article-summary">Zoom out from a motherboard and look at the modern world: hyperscale data centers act as CPU/GPU cores, fiber networks form the system bus, and the electric grid is the power rail holding the whole machine together.</p>
+        <ul class="tag-list" aria-label="Topics"><li>Perspective</li><li>Grid Modernization</li><li>Control</li></ul>
+      </header>
+
+      <div class="article-layout has-toc">
+        <div class="prose">
+<p>Open up any modern computer and you find a familiar set of subsystems working in lockstep: processor cores crunching instructions, memory holding active state, high-speed buses shuttling data between chips, voltage regulators keeping power rails rock-steady, heatsinks carrying away waste heat, and an operating system coordinating every resource.</p>
+<p>Now zoom out from millimeters of silicon to thousands of kilometers of geography. Piece by piece, we are assembling that exact same architecture across the physical world. What used to live inside a chassis on a desk is stretching out across cities, substations, communication corridors, and power networks—turning the world itself into a distributed computer.</p>
+<h2 id="zooming-out-from-the-motherboard">Zooming Out from the Motherboard</h2>
+<p>If you map the physical infrastructure around us onto a computer block diagram, the parallels stop looking poetic and start looking architectural:</p>
+<ul><li><strong>Hyperscale data centers are the CPU and GPU cores:</strong> Just as a processor concentrates billions of transistors onto a single die to execute logic and matrix math, modern data centers concentrate tens to hundreds of megawatts of silicon into regional compute clusters. That is where training runs, large-scale forecasts, and system-level optimization happen.</li><li><strong>Cloud regions and edge nodes are memory and storage:</strong> Long-term telemetry archives and digital models act like solid-state storage, while edge gateways and state estimators right next to substations or factories act like fast working RAM—keeping hot operational state close to the point of action.</li><li><strong>Fiber, wireless networks, and connected devices are the system bus and I/O:</strong> Subsea fiber, 5G backhaul, and utility communication links move measurements and commands like <code>PCIe</code> lanes across a motherboard. Phasor measurement units, smart meters, electric vehicles, industrial drives, and inverters act as the peripherals—the sensors that read physical reality and the actuators that push back on it.</li></ul>
+<figure class="post-figure"><img src="../assets/computer-to-world-map.svg" alt="Architectural parallel between a computer motherboard and planetary-scale infrastructure" loading="lazy"><figcaption>Architectural parallel between a computer motherboard and planetary-scale infrastructure</figcaption></figure>
+<p>Seen side by side, almost every layer inside a machine now has a recognizable planetary counterpart:</p>
+<div class="table-wrap"><table><thead><tr><th>Computer Layer</th><th>Role Inside a PC</th><th>Counterpart in the Physical World</th></tr></thead><tbody><tr><td><strong>CPU &amp;amp; GPU Cores</strong></td><td>Execute logic, simulation, and inference</td><td>Hyperscale data centers &amp;amp; regional compute clusters</td></tr><tr><td><strong>RAM &amp;amp; Storage</strong></td><td>Hold working state and long-term history</td><td>Edge state caches, cloud archives, and digital twins</td></tr><tr><td><strong>System Bus</strong></td><td>Move bits rapidly between subsystems</td><td>Fiber backbones, 5G links, and substation networks</td></tr><tr><td><strong>I/O Peripherals</strong></td><td>Sense inputs and actuate outputs</td><td>Smart meters, PMUs, EV chargers, drives, and inverters</td></tr><tr><td><strong>VRM &amp;amp; Power Rails</strong></td><td>Keep core voltage stable under load spikes</td><td>Electric grid, substations, inverters, and batteries</td></tr><tr><td><strong>OS Kernel &amp;amp; Drivers</strong></td><td>Schedule tasks and enforce safety limits</td><td>Closed-loop control, optimization, and asset-health systems</td></tr></tbody></table></div>
+<h2 id="the-electric-grid-is-the-motherboard-s-power-rail">The Electric Grid Is the Motherboard's Power Rail</h2>
+<p>If data centers are the CPUs and GPUs of this world-scale machine, then the electric grid is its <strong>power delivery network</strong>—and that is where the analogy stops being abstract and becomes an engineering constraint.</p>
+<p>On a circuit board, a faster GPU is useless if the <strong>Voltage Regulator Module (VRM)</strong> and decoupling capacitors cannot keep up when billions of transistors switch simultaneously. If the supply sags during a sudden step load, timing breaks and the processor crashes.</p>
+<p>The exact same physics now plays out at megawatt scale. Bulk power plants act as the main power supply; substations and power-electronic inverters act as multiphase switching regulators stepping and shaping power; grid-scale batteries act as giant decoupling capacitors absorbing rapid swings; and cooling plants manage the thermal limits of both data-center halls and semiconductor switches.</p>
+<figure class="post-figure"><img src="../assets/power-rail-analogy.svg" alt="Comparison between a motherboard voltage regulator rail and the electric grid feeding data centers and feeders" loading="lazy"><figcaption>Comparison between a motherboard voltage regulator rail and the electric grid feeding data centers and feeders</figcaption></figure>
+<p>Look at what happens on a modern distribution feeder. A single utility line may now serve fast-ramping compute loads, bidirectional rooftop solar, and clustered EV charging at the same time. Without coordinated power-rail regulation, bus voltages swing past their <code>0.95</code> to <code>1.05 p.u.</code> limits—the grid equivalent of severe voltage droop on a motherboard rail.</p>
+<h2 id="every-computer-needs-an-operating-system">Every Computer Needs an Operating System</h2>
+<p>Hardware alone does not make a working computer. Without an operating system scheduling tasks, balancing power states, and isolating faults, silicon either sits idle or overheats.</p>
+<p>As physical infrastructure becomes programmable, <strong>closed-loop control, optimization, and hardware health intelligence become the operating system of the physical world</strong>:</p>
+<ol><li><strong>Coordinating state across timescales:</strong> Fast converter firmware stabilizes sub-second disturbances locally at the edge, while network-level coordinators adjust setpoints across feeders every few seconds or minutes.</li><li><strong>Respecting physical guardrails:</strong> Learning-based coordinators can anticipate changing loads and dispatch assets smoothly, but only when electrical bounds and system dynamics are built directly into the controller.</li><li><strong>Keeping hardware healthy under load:</strong> Tracking thermal and switching stress inside power semiconductor modules lets the control layer shift strain away from aging components before a failure takes a feeder offline.</li></ol>
+<aside class="callout callout-important"><p class="callout-title">Important</p><p>In consumer software, a bug means a frozen tab or a quick reboot. On a physical power rail, an unguarded decision trips protection relays, drops critical loads, or damages transformers and power electronics. The operating system of physical infrastructure must answer to physics first.</p></aside>
+<figure class="post-figure"><img src="../assets/planetary-control-loop.svg" alt="Closed-loop feedback architecture acting as the operating system for physical infrastructure" loading="lazy"><figcaption>Closed-loop feedback architecture acting as the operating system for physical infrastructure</figcaption></figure>
+<h2 id="why-the-bottleneck-moves-to-physics">Why the Bottleneck Moves to Physics</h2>
+<p>In microprocessor history, engineers eventually hit a wall where adding more raw transistors was no longer the hardest part—delivering clean power, routing signals without congestion, and getting heat out of the package became the defining limits of performance.</p>
+<p>Our planetary computer is entering that same era. Building more data-center "cores" is only half the problem. How fast, cleanly, and reliably the world can compute now depends on the power rail underneath it—on modernizing the electric grid, validating controllers in coupled simulation before deployment, and closing the loop between physical assets and intelligent control.</p>
+<p>That intersection—where algorithms meet power delivery, dynamics, and hardware reliability—is what this blog is built to explore.</p>
+        </div>
+        <aside class="article-toc" data-toc aria-label="Table of contents">
+          <p class="toc-title">On this page</p>
+          <ul>
+            <li class="toc-l2"><a href="#zooming-out-from-the-motherboard">Zooming Out from the Motherboard</a></li>
+            <li class="toc-l2"><a href="#the-electric-grid-is-the-motherboard-s-power-rail">The Electric Grid Is the Motherboard&#x27;s Power Rail</a></li>
+            <li class="toc-l2"><a href="#every-computer-needs-an-operating-system">Every Computer Needs an Operating System</a></li>
+            <li class="toc-l2"><a href="#why-the-bottleneck-moves-to-physics">Why the Bottleneck Moves to Physics</a></li>
+          </ul>
+        </aside>
+      </div>
+
+      <footer class="article-footer">
+        <div class="article-share">
+          <button class="button button-secondary" type="button" data-copy-url>Copy link</button>
+          <a class="button button-secondary" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fvrushabhd1.github.io%2Fblogs%2Fworld-is-becoming-a-computer%2F" target="_blank" rel="noopener">Share on LinkedIn</a>
+          <a class="article-back-bottom" href="../">← Back to all blogs</a>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div><span class="brand-mark small">VD</span><p>AI, control &amp; energy systems.<br>Oak Ridge, Tennessee.</p></div>
+    <div class="footer-links"><a href="https://www.webofscience.com/wos/author/record/AFN-3353-2022" target="_blank" rel="noopener">Web of Science</a><a href="https://www.researchgate.net/profile/Vrushabh-Donge" target="_blank" rel="noopener">ResearchGate</a><a href="../../assets/vrushabh-donge-cv.pdf" target="_blank" rel="noopener">CV</a></div>
+    <p class="copyright">© <span data-year></span> Vrushabh Donge</p>
+  </footer>
+</body>
+</html>

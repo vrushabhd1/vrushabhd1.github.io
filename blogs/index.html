@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Essays and technical notes on grid modernization, learning-based control, optimization, and power-electronics reliability.">
+  <meta name="theme-color" content="#06140f">
+  <link rel="canonical" href="https://vrushabhd1.github.io/blogs/">
+  <meta property="og:title" content="Blogs — Vrushabh Donge">
+  <meta property="og:description" content="Essays and technical notes on grid modernization, learning-based control, optimization, and power-electronics reliability.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vrushabhd1.github.io/blogs/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('vd-theme');
+        const theme = saved === 'light' ? 'light' : 'dark';
+        document.documentElement.dataset.theme = theme;
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#f5f8f2' : '#06140f');
+      } catch {}
+    })();
+  </script>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../script.js" defer></script>
+  <title>Blogs — Vrushabh Donge</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
+    <a class="brand" href="../" aria-label="Vrushabh Donge, home">
+      <span class="brand-mark">VD</span>
+      <span class="brand-copy"><strong>Vrushabh Donge</strong><small>Research portfolio</small></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+      <a href="../research/">Research &amp; Work</a>
+      <a href="../publications/">Publications</a>
+      <a href="../journey/">Journey</a>
+      <a href="./" class="is-active" aria-current="page">Blogs</a>
+      <a class="nav-contact" href="../connect/">Connect</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" aria-pressed="false" title="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+        </svg>
+      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span><span class="sr-only">Open navigation</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section blog-hero" aria-labelledby="blogs-title">
+      <div class="publication-head reveal">
+        <div class="section-heading compact">
+          <p class="eyebrow"><span></span> Writing &amp; research notes</p>
+          <h1 id="blogs-title">Ideas on learning, control, and the modern grid.</h1>
+          <p class="blog-intro">Long-form notes connecting dynamical systems, optimization, and practical energy engineering.</p>
+        </div>
+        <div class="publication-links">
+          <a href="feed.xml">RSS feed</a>
+          <a href="../publications/">Publications</a>
+        </div>
+      </div>
+
+      <div class="blog-tools reveal">
+        <div class="filter-group" role="group" aria-label="Filter articles by topic">
+          <button class="filter-button active" type="button" data-blog-filter="all" aria-pressed="true">All <span>1</span></button><button class="filter-button" type="button" data-blog-filter="control" aria-pressed="false">Control <span>1</span></button><button class="filter-button" type="button" data-blog-filter="grid modernization" aria-pressed="false">Grid Modernization <span>1</span></button><button class="filter-button" type="button" data-blog-filter="perspective" aria-pressed="false">Perspective <span>1</span></button>
+        </div>
+        <label class="publication-search"><span class="sr-only">Search articles</span><input type="search" id="blog-search" placeholder="Search title, topic, or keyword"><i aria-hidden="true"></i></label>
+      </div>
+
+      <div class="blog-list" aria-live="polite">
+        <article class="blog-card reveal" data-tags="perspective|grid modernization|control" data-search="the world is becoming a computer zoom out from a motherboard and look at the modern world: hyperscale data centers act as cpu/gpu cores, fiber networks form the system bus, and the electric grid is the power rail holding the whole machine together. perspective grid modernization control dec 27, 2026">
+          <div class="blog-meta"><span>Dec 27, 2026</span><span>5 min read</span></div>
+          <h2><a href="world-is-becoming-a-computer/">The World Is Becoming a Computer</a></h2>
+          <p>Zoom out from a motherboard and look at the modern world: hyperscale data centers act as CPU/GPU cores, fiber networks form the system bus, and the electric grid is the power rail holding the whole machine together.</p>
+          <div class="blog-card-foot">
+            <ul class="blog-tags" aria-label="Topics"><li>Perspective</li><li>Grid Modernization</li><li>Control</li></ul>
+            <a class="blog-read-link" href="world-is-becoming-a-computer/">Read article →</a>
+          </div>
+        </article>
+        <p class="no-results" data-blog-empty hidden>No articles match that search.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><span class="brand-mark small">VD</span><p>AI, control &amp; energy systems.<br>Oak Ridge, Tennessee.</p></div>
+    <div class="footer-links"><a href="https://www.webofscience.com/wos/author/record/AFN-3353-2022" target="_blank" rel="noopener">Web of Science</a><a href="https://www.researchgate.net/profile/Vrushabh-Donge" target="_blank" rel="noopener">ResearchGate</a><a href="../assets/vrushabh-donge-cv.pdf" target="_blank" rel="noopener">CV</a></div>
+    <p class="copyright">© <span data-year></span> Vrushabh Donge</p>
+  </footer>
+</body>
+</html>
