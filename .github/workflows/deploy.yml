@@ -37,6 +37,11 @@ jobs:
           test -f dist/index.html
           test -f dist/styles.css
           test -f dist/script.js
+          test -f dist/research/index.html
+          test -f dist/work/index.html
+          test -f dist/publications/index.html
+          test -f dist/journey/index.html
+          test -f dist/connect/index.html
           test -f dist/blogs/index.html
 
       - name: Publish to GitHub Pages

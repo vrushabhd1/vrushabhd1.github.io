@@ -34,17 +34,16 @@
 
   <header class="site-header" data-header>
     <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
-    <a class="brand" href="#top" aria-label="Vrushabh Donge, home">
+    <a class="brand" href="./" aria-label="Vrushabh Donge, home">
       <span class="brand-mark">VD</span>
       <span class="brand-copy"><strong>Vrushabh Donge</strong><small>Research portfolio</small></span>
     </a>
     <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-      <a href="#work">Work</a>
-      <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
-      <a href="#journey">Journey</a>
+      <a href="research/">Research &amp; Work</a>
+      <a href="publications/">Publications</a>
+      <a href="journey/">Journey</a>
       <a href="blogs/">Blogs</a>
-      <a class="nav-contact" href="#contact">Connect</a>
+      <a class="nav-contact" href="connect/">Connect</a>
     </nav>
     <div class="header-actions">
       <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" aria-pressed="false" title="Toggle theme">
@@ -68,10 +67,28 @@
       <div class="hero-copy reveal">
         <p class="eyebrow"><span></span> AI · Control · Energy systems</p>
         <h1 id="hero-title">Learning the system.<br><span>Closing the loop.</span></h1>
-        <p class="hero-intro">I’m Vrushabh Donge, a researcher building data-driven control and health-intelligence systems for a more reliable, adaptive electric grid.</p>
+        <p class="hero-intro">I’m Vrushabh Donge, a research scientist building learning and control frameworks for a more resilient, reliable, adaptive electric grid and energy systems.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#work">Explore the work</a>
+          <a class="button button-primary" href="research/">Explore research &amp; work</a>
           <a class="button button-secondary" href="assets/vrushabh-donge-cv.pdf" target="_blank" rel="noopener">View CV</a>
+        </div>
+        <div class="hero-links" aria-label="Academic and code profiles">
+          <a href="https://scholar.google.com/citations?user=Zb04ci4AAAAJ&amp;hl=en" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            Google Scholar
+          </a>
+          <a href="https://www.linkedin.com/in/vrushabh-donge/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://github.com/vrushabhd1" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            GitHub
+          </a>
+          <a href="https://orcid.org/0000-0002-3165-9852" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 10v6M9 7.5h.01M13 10h2a2.5 2.5 0 0 1 0 5h-2v-5z"/></svg>
+            ORCID
+          </a>
         </div>
         <div class="hero-context" aria-label="Current role and location">
           <div><span>Current role</span><strong>Postdoctoral Research Associate</strong></div>
@@ -80,314 +97,137 @@
       </div>
 
       <div class="hero-visual reveal" data-delay="1">
-        <svg class="network-map" viewBox="0 0 620 620" role="img" aria-label="Abstract connected energy system">
-          <defs>
-            <linearGradient id="line-gradient" x1="0" y1="0" x2="1" y2="1">
-              <stop stop-color="#52e5d6" stop-opacity=".2"/>
-              <stop offset=".5" stop-color="#bdff50" stop-opacity=".92"/>
-              <stop offset="1" stop-color="#ff9559" stop-opacity=".2"/>
-            </linearGradient>
-          </defs>
-          <g class="network-lines" fill="none" stroke="url(#line-gradient)">
-            <path d="M70 345 C150 175 247 200 310 310 S463 458 550 255"/>
-            <path d="M86 222 C196 260 222 116 352 166 S472 370 554 407"/>
-            <path d="M123 454 C221 392 283 492 382 414 S445 187 520 130"/>
-            <path d="M190 92 C214 206 418 217 450 79"/>
-          </g>
-          <g class="network-nodes">
-            <circle cx="70" cy="345" r="7"/><circle cx="86" cy="222" r="5"/>
-            <circle cx="123" cy="454" r="6"/><circle cx="190" cy="92" r="5"/>
-            <circle cx="310" cy="310" r="10" class="node-core"/>
-            <circle cx="352" cy="166" r="6"/><circle cx="382" cy="414" r="5"/>
-            <circle cx="450" cy="79" r="7"/><circle cx="520" cy="130" r="5"/>
-            <circle cx="550" cy="255" r="7"/><circle cx="554" cy="407" r="5"/>
-          </g>
-        </svg>
-        <div class="portrait-frame">
-          <img src="assets/profile.jpg" width="571" height="644" alt="Vrushabh Donge" fetchpriority="high">
-          <div class="portrait-caption"><span>Research focus</span><strong>Grid intelligence &amp; reliability</strong></div>
+        <div class="field-marquee" aria-label="Control, dynamics, and machine learning focus areas">
+          <div class="field-track">
+            <span>Distributed decision &amp; control</span>
+            <span>Dynamical systems</span>
+            <span>Nonlinear control</span>
+            <span>Feedback control</span>
+            <span>Linear control systems</span>
+            <span>Optimization &amp; MPC</span>
+            <span>Applied mathematics</span>
+            <span>Dynamic boundary</span>
+            <span>Machine learning</span>
+            <span>Deep learning</span>
+            <span>Neural networks</span>
+            <span>Feedforward &amp; backpropagation</span>
+            <span aria-hidden="true">Distributed decision &amp; control</span>
+            <span aria-hidden="true">Dynamical systems</span>
+            <span aria-hidden="true">Nonlinear control</span>
+            <span aria-hidden="true">Feedback control</span>
+            <span aria-hidden="true">Linear control systems</span>
+            <span aria-hidden="true">Optimization &amp; MPC</span>
+            <span aria-hidden="true">Applied mathematics</span>
+            <span aria-hidden="true">Dynamic boundary</span>
+            <span aria-hidden="true">Machine learning</span>
+            <span aria-hidden="true">Deep learning</span>
+            <span aria-hidden="true">Neural networks</span>
+            <span aria-hidden="true">Feedforward &amp; backpropagation</span>
+          </div>
         </div>
-        <div class="signal-card signal-card-top" aria-hidden="true"><span class="pulse"></span> Real-time control</div>
-        <div class="signal-card signal-card-bottom" aria-hidden="true"><strong>13</strong> peer-reviewed papers</div>
+
+        <div class="portrait-stage">
+          <svg class="network-map" viewBox="0 0 620 620" role="img" aria-label="Abstract connected energy system">
+            <defs>
+              <linearGradient id="line-gradient" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#52e5d6" stop-opacity=".2"/>
+                <stop offset=".5" stop-color="#bdff50" stop-opacity=".92"/>
+                <stop offset="1" stop-color="#ff9559" stop-opacity=".2"/>
+              </linearGradient>
+            </defs>
+            <g class="network-lines" fill="none" stroke="url(#line-gradient)">
+              <path d="M70 345 C150 175 247 200 310 310 S463 458 550 255"/>
+              <path d="M86 222 C196 260 222 116 352 166 S472 370 554 407"/>
+              <path d="M123 454 C221 392 283 492 382 414 S445 187 520 130"/>
+              <path d="M190 92 C214 206 418 217 450 79"/>
+            </g>
+            <g class="network-nodes">
+              <circle cx="70" cy="345" r="7"/><circle cx="86" cy="222" r="5"/>
+              <circle cx="123" cy="454" r="6"/><circle cx="190" cy="92" r="5"/>
+              <circle cx="310" cy="310" r="10" class="node-core"/>
+              <circle cx="352" cy="166" r="6"/><circle cx="382" cy="414" r="5"/>
+              <circle cx="450" cy="79" r="7"/><circle cx="520" cy="130" r="5"/>
+              <circle cx="550" cy="255" r="7"/><circle cx="554" cy="407" r="5"/>
+            </g>
+          </svg>
+          <div class="portrait-frame">
+            <img src="assets/profile.jpg" width="571" height="644" alt="Vrushabh Donge" fetchpriority="high">
+            <div class="portrait-caption"><span>Research focus</span><strong>Grid intelligence &amp; reliability</strong></div>
+          </div>
+          <div class="signal-card orbit-pill orbit-lt" aria-hidden="true"><span class="pulse"></span> Reinforcement learning</div>
+          <div class="signal-card orbit-pill orbit-lm" aria-hidden="true"><span class="dot dot-cyan"></span> Optimal control</div>
+          <div class="signal-card orbit-pill orbit-lb" aria-hidden="true"><span class="dot dot-lime"></span> Surrogate learning</div>
+          <div class="signal-card orbit-pill orbit-rt" aria-hidden="true"><span class="dot dot-lime"></span> Grid modernization</div>
+          <div class="signal-card orbit-pill orbit-rm" aria-hidden="true"><span class="dot dot-orange"></span> Power electronics &amp; health</div>
+          <div class="signal-card orbit-pill orbit-rb" aria-hidden="true"><span class="dot dot-cyan"></span> Multi-agent systems</div>
+        </div>
+
+        <div class="field-marquee reverse" aria-label="Power systems, hardware, and grid domain areas">
+          <div class="field-track">
+            <span>Power systems</span>
+            <span>Power electronics</span>
+            <span>Semiconductor power modules</span>
+            <span>Transformers</span>
+            <span>Microgrids</span>
+            <span>Networked microgrids</span>
+            <span>Grid analytics</span>
+            <span>Electricity markets</span>
+            <span>Critical minerals</span>
+            <span>Real-time control</span>
+            <span aria-hidden="true">Power systems</span>
+            <span aria-hidden="true">Power electronics</span>
+            <span aria-hidden="true">Semiconductor power modules</span>
+            <span aria-hidden="true">Transformers</span>
+            <span aria-hidden="true">Microgrids</span>
+            <span aria-hidden="true">Networked microgrids</span>
+            <span aria-hidden="true">Grid analytics</span>
+            <span aria-hidden="true">Electricity markets</span>
+            <span aria-hidden="true">Critical minerals</span>
+            <span aria-hidden="true">Real-time control</span>
+          </div>
+        </div>
       </div>
 
-      <div class="scroll-cue" aria-hidden="true"><span></span>Scroll to investigate</div>
+      <div class="scroll-cue" aria-hidden="true"><span></span>Scroll to explore</div>
     </section>
 
     <section class="proof-strip" aria-label="Research profile">
       <div class="proof-item"><strong>2024–Now</strong><span>Energy systems research at ORNL</span></div>
       <div class="proof-item"><strong>Ph.D.</strong><span>Electrical Engineering, UT Arlington</span></div>
-      <div class="proof-item"><strong>4.00</strong><span>Doctoral GPA</span></div>
       <div class="proof-item"><strong>IEEE</strong><span>Author, reviewer &amp; member</span></div>
     </section>
 
-    <section class="section work-section" id="work" aria-labelledby="work-title">
+    <section class="section home-overview" aria-labelledby="overview-title">
       <div class="section-heading reveal">
-        <p class="eyebrow"><span></span> Selected work</p>
-        <h2 id="work-title">From dynamic models to decisions that hold up in the real world.</h2>
-        <p>I work across the full loop: sensing the system, learning its behavior, optimizing a response, and testing the result in realistic energy workflows.</p>
+        <p class="eyebrow"><span></span> Explore the portfolio</p>
+        <h2 id="overview-title">Research, engineering workflows, and writing.</h2>
+        <p>Dive into each dedicated section for interactive experiments, full publication records, career milestones, and essays.</p>
       </div>
-
-      <article class="feature-case reveal">
-        <div class="case-copy">
-          <p class="case-meta">Oak Ridge National Laboratory · Grid modernization</p>
-          <h3>Coordinating voltage across a changing distribution grid.</h3>
-          <p>Developed a neural-network-based network coordinator to limit feeder voltage deviations, supported by an end-to-end co-simulation workflow connecting MATLAB/Simulink, OpenDSS, and Python.</p>
-          <ul class="tag-list" aria-label="Methods">
-            <li>Neural networks</li><li>OpenDSS</li><li>Co-simulation</li><li>Voltage regulation</li>
-          </ul>
-        </div>
-        <div class="case-visual voltage-demo" data-mode="compare" aria-label="Interactive feeder voltage profile">
-          <div class="chart-head">
-            <div class="chart-title-group">
-              <span>Feeder voltage profile</span>
-              <output class="chart-readout" data-chart-readout>ANSI C84.1 · 0.95–1.05 p.u.</output>
-            </div>
-            <div class="chart-modes" role="group" aria-label="Voltage profile view">
-              <button class="chart-mode active" type="button" data-chart-mode="compare" aria-pressed="true">Compare</button>
-              <button class="chart-mode" type="button" data-chart-mode="raw" aria-pressed="false">Baseline</button>
-              <button class="chart-mode" type="button" data-chart-mode="control" aria-pressed="false">Coordinated</button>
-            </div>
-          </div>
-          <svg class="voltage-svg" viewBox="0 0 640 300" data-voltage-svg tabindex="0" role="img" aria-label="Interactive 33-bus distribution feeder voltage profile comparing uncoordinated baseline excursions against neural-network coordinated regulation within 0.95 to 1.05 per-unit">
-            <defs>
-              <linearGradient id="area-fill" x1="0" y1="0" x2="0" y2="1">
-                <stop stop-color="#bdff50" stop-opacity=".24"/>
-                <stop offset="1" stop-color="#bdff50" stop-opacity="0"/>
-              </linearGradient>
-            </defs>
-            <g class="grid-lines">
-              <path d="M52 60H612M52 105H612M52 150H612M52 195H612M52 240H612"/>
-              <path d="M52 36V256M227 36V256M420 36V256M612 36V256"/>
-            </g>
-            <rect x="52" y="105" width="560" height="90" rx="4" class="control-band"/>
-            <path class="nominal-line" d="M52 150H612"/>
-            <g class="axis-labels" aria-hidden="true">
-              <text x="44" y="109" text-anchor="end">1.05</text>
-              <text x="44" y="154" text-anchor="end">1.00</text>
-              <text x="44" y="199" text-anchor="end">0.95</text>
-              <text x="52" y="276" text-anchor="start">Bus 01</text>
-              <text x="227" y="276" text-anchor="middle">Bus 11</text>
-              <text x="420" y="276" text-anchor="middle">Bus 22</text>
-              <text x="612" y="276" text-anchor="end">Bus 33</text>
-            </g>
-            <path class="area" data-area-path d="M52 141 C130 135 200 138 280 144 S440 156 612 147 L612 256 L52 256Z"/>
-            <path class="line line-raw" data-raw-path d="M52 139 C120 110 155 88 210 92 S350 218 460 220 S560 198 612 196"/>
-            <path class="line line-control" data-control-path d="M52 141 C130 135 200 138 280 144 S440 156 612 147"/>
-            <g class="chart-cursor" data-chart-cursor hidden>
-              <line data-cursor-line x1="52" x2="52" y1="36" y2="256"/>
-              <circle class="cursor-dot raw" data-cursor-raw cx="52" cy="139" r="5"/>
-              <circle class="cursor-dot control" data-cursor-control cx="52" cy="141" r="6"/>
-            </g>
-          </svg>
-          <div class="chart-footer">
-            <div class="chart-legend">
-              <span><i class="raw-dot"></i>Baseline</span>
-              <span><i class="control-dot"></i>NN Coordinated</span>
-            </div>
-            <span class="chart-stat" data-chart-stat>Max |ΔV|: 0.015 p.u. · 33/33 buses in band</span>
-          </div>
-        </div>
-      </article>
-
-      <div class="case-grid">
-        <article class="case-card reveal">
-          <div class="case-icon health-icon" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-          <p class="case-meta">Power electronics · Reliability</p>
-          <h3>Turning degradation signals into asset-health intelligence.</h3>
-          <p>Designed health-monitoring methods for power semiconductor modules, including real-time degradation classification and a physics-of-failure-informed LSTM framework.</p>
-          <ul class="tag-list"><li>Diagnostics</li><li>Prognostics</li><li>Physics-informed ML</li></ul>
-        </article>
-        <article class="case-card reveal" data-delay="1">
-          <div class="case-icon mode-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-          <p class="case-meta">Reinforcement learning · Scalable control</p>
-          <h3>Learning useful control policies from less data.</h3>
-          <p>Developed accelerated and data-efficient model-free RL methods using dynamic mode decomposition and Koopman operators, with validation on consensus and power-system networks.</p>
-          <ul class="tag-list"><li>DMD</li><li>Koopman operators</li><li>Optimal control</li></ul>
-        </article>
-      </div>
-    </section>
-
-    <section class="section research-section" id="research" aria-labelledby="research-title">
-      <div class="research-layout">
-        <div class="section-heading reveal">
-          <p class="eyebrow"><span></span> Research perspective</p>
-          <h2 id="research-title">The grid is not just infrastructure. It is a learning system.</h2>
-          <p>My work connects algorithms to physical behavior, so intelligent decisions remain explainable, constrained, and operationally useful.</p>
-        </div>
-        <div class="research-principles">
-          <article class="principle reveal">
-            <div class="principle-mark sensing" aria-hidden="true"></div>
-            <div><h3>Observe the right signals</h3><p>Fuse data, models, and domain knowledge to expose the behavior that matters.</p></div>
-          </article>
-          <article class="principle reveal">
-            <div class="principle-mark learning" aria-hidden="true"></div>
-            <div><h3>Learn with structure</h3><p>Use system dynamics and physics to make learning faster, safer, and more data-efficient.</p></div>
-          </article>
-          <article class="principle reveal">
-            <div class="principle-mark control" aria-hidden="true"></div>
-            <div><h3>Act under constraints</h3><p>Translate intelligence into scalable control and optimization for real operating conditions.</p></div>
-          </article>
-        </div>
-      </div>
-      <div class="capability-cloud reveal" aria-label="Technical capabilities">
-        <span>Reinforcement learning</span><span>Multi-agent systems</span><span>Model predictive control</span><span>Power systems</span><span>Health monitoring</span><span>Time-series modeling</span><span>Optimization</span><span>Power electronics</span><span>MATLAB / Simulink</span><span>Python</span><span>OpenDSS</span><span>PyTorch</span>
-      </div>
-    </section>
-
-    <section class="section publication-section" id="publications" aria-labelledby="publications-title">
-      <div class="publication-head reveal">
-        <div class="section-heading compact">
-          <p class="eyebrow"><span></span> Publication archive</p>
-          <h2 id="publications-title">Research in control, learning, and energy systems.</h2>
-        </div>
-        <div class="publication-links">
-          <a href="https://scholar.google.com/citations?user=Zb04ci4AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-          <a href="https://orcid.org/0000-0002-3165-9852" target="_blank" rel="noopener">ORCID</a>
-        </div>
-      </div>
-
-      <div class="publication-tools reveal">
-        <div class="filter-group" role="group" aria-label="Filter publications">
-          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All <span>14</span></button>
-          <button class="filter-button" type="button" data-filter="journal" aria-pressed="false">Journals <span>6</span></button>
-          <button class="filter-button" type="button" data-filter="conference" aria-pressed="false">Conferences <span>7</span></button>
-          <button class="filter-button" type="button" data-filter="dissertation" aria-pressed="false">Dissertation <span>1</span></button>
-        </div>
-        <label class="publication-search"><span class="sr-only">Search publications</span><input type="search" id="publication-search" placeholder="Search title, venue, or year"><i aria-hidden="true"></i></label>
-      </div>
-
-      <div class="publication-list" aria-live="polite">
-        <article class="publication-item reveal" data-type="conference" data-search="2025 data driven voltage regulation distribution grid nonlinear autoregressive narx ieee ecce">
-          <div class="pub-year">2025</div>
-          <div class="pub-main"><span class="pub-type">Conference</span><h3>Data-Driven Voltage Regulation of Distribution Grid Using Nonlinear Autoregressive Model with Exogenous Inputs (NARX)</h3><p><strong>V. S. Donge</strong>, J. O. P. Pinto, A. Adib, R. S. K. Moorthy, M. Chinthavali · IEEE ECCE</p></div>
-          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for NARX voltage regulation paper">Cite</button><a class="pub-link" href="https://ieeexplore.ieee.org/abstract/document/11259959" target="_blank" rel="noopener" aria-label="Open NARX voltage regulation paper">View paper</a></div>
-        </article>
-        <article class="publication-item reveal" data-type="journal" data-search="2024 efficient reward shaping multiagent systems ieee transactions control network systems">
-          <div class="pub-year">2024</div>
-          <div class="pub-main"><span class="pub-type">Journal</span><h3>Efficient Reward Shaping for Multiagent Systems</h3><p><strong>V. S. Donge</strong>, B. Lian, F. L. Lewis, A. Davoudi · IEEE TCNS</p></div>
-          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Efficient Reward Shaping paper">Cite</button><a class="pub-link" href="https://doi.org/10.1109/TCNS.2024.3401000" target="_blank" rel="noopener" aria-label="Open Efficient Reward Shaping paper">View paper</a></div>
-        </article>
-        <article class="publication-item reveal" data-type="journal" data-search="2024 2023 data efficient reinforcement learning complex nonlinear systems ieee transactions cybernetics">
-          <div class="pub-year">2024</div>
-          <div class="pub-main"><span class="pub-type">Journal</span><h3>Data-Efficient Reinforcement Learning for Complex Nonlinear Systems</h3><p><strong>V. S. Donge</strong>, B. Lian, F. L. Lewis, A. Davoudi · IEEE Transactions on Cybernetics</p></div>
-          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Data-Efficient Reinforcement Learning paper">Cite</button><a class="pub-link" href="https://ieeexplore.ieee.org/document/10302347" target="_blank" rel="noopener" aria-label="Open Data-Efficient Reinforcement Learning paper">View paper</a></div>
-        </article>
-        <article class="publication-item reveal" data-type="journal" data-search="2024 distributed minmax strategy multiplayer games stability robustness algorithms ieee tnnls">
-          <div class="pub-year">2024</div>
-          <div class="pub-main"><span class="pub-type">Journal</span><h3>Distributed Minmax Strategy for Multiplayer Games: Stability, Robustness, and Algorithms</h3><p>B. Lian, <strong>V. S. Donge</strong>, W. Xue, F. L. Lewis, A. Davoudi · IEEE TNNLS</p></div>
-          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Distributed Minmax Strategy paper">Cite</button><a class="pub-link" href="https://ieeexplore.ieee.org/document/9933469" target="_blank" rel="noopener" aria-label="Open Distributed Minmax Strategy paper">View paper</a></div>
-        </article>
-        <article class="publication-item reveal" data-type="journal" data-search="2024 data driven inverse reinforcement learning control linear multiplayer games ieee tnnls">
-          <div class="pub-year">2024</div>
-          <div class="pub-main"><span class="pub-type">Journal</span><h3>Data-Driven Inverse Reinforcement Learning Control for Linear Multiplayer Games</h3><p>B. Lian, <strong>V. S. Donge</strong>, F. L. Lewis, T. Chai, A. Davoudi · IEEE TNNLS</p></div>
-          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Data-Driven Inverse Reinforcement Learning paper">Cite</button><a class="pub-link" href="https://ieeexplore.ieee.org/document/9815022" target="_blank" rel="noopener" aria-label="Open Data-Driven Inverse Reinforcement Learning paper">View paper</a></div>
-        </article>
-        <article class="publication-item reveal" data-type="journal" data-search="2023 accelerated reinforcement learning dynamic mode decomposition ieee tcns">
-          <div class="pub-year">2023</div>
-          <div class="pub-main"><span class="pub-type">Journal</span><h3>Accelerated Reinforcement Learning Via Dynamic Mode Decomposition</h3><p><strong>V. S. Donge</strong>, B. Lian, F. L. Lewis, A. Davoudi · IEEE TCNS</p></div>
-          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Accelerated Reinforcement Learning paper">Cite</button><a class="pub-link" href="https://ieeexplore.ieee.org/document/10076803" target="_blank" rel="noopener" aria-label="Open Accelerated Reinforcement Learning paper">View paper</a></div>
-        </article>
-        <article class="publication-item reveal" data-type="journal" data-search="2023 multiagent graphical games inverse reinforcement learning ieee tcns">
-          <div class="pub-year">2023</div>
-          <div class="pub-main"><span class="pub-type">Journal</span><h3>Multiagent Graphical Games With Inverse Reinforcement Learning</h3><p><strong>V. S. Donge</strong>, B. Lian, F. L. Lewis, A. Davoudi · IEEE TCNS</p></div>
-          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Multiagent Graphical Games paper">Cite</button><a class="pub-link" href="https://ieeexplore.ieee.org/document/9905980" target="_blank" rel="noopener" aria-label="Open Multiagent Graphical Games paper">View paper</a></div>
-        </article>
-        <article class="publication-item reveal" data-type="conference" data-search="2022 inverse reinforcement learning control linear multiplayer games ieee cdc">
-          <div class="pub-year">2022</div>
-          <div class="pub-main"><span class="pub-type">Conference</span><h3>Inverse Reinforcement Learning Control for Linear Multiplayer Games</h3><p>B. Lian, <strong>V. S. Donge</strong>, F. L. Lewis, T. Chai, A. Davoudi · IEEE CDC</p></div>
-          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Inverse Reinforcement Learning Control paper">Cite</button><a class="pub-link" href="https://ieeexplore.ieee.org/abstract/document/9992683" target="_blank" rel="noopener" aria-label="Open Inverse Reinforcement Learning Control paper">View paper</a></div>
-        </article>
-        <article class="publication-item reveal" data-type="conference" data-search="2020 robust path integral control stochastic differential games ieee med">
-          <div class="pub-year">2020</div>
-          <div class="pub-main"><span class="pub-type">Conference</span><h3>Robust Path Integral Control on Stochastic Differential Games</h3><p><strong>V. S. Donge</strong>, P. Akshay, S. Kharade, S. R. Wagh, N. M. Singh · IEEE MED</p></div>
-          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Robust Path Integral Control paper">Cite</button><a class="pub-link" href="https://doi.org/10.1109/MED48518.2020.9183351" target="_blank" rel="noopener" aria-label="Open Robust Path Integral Control paper">View paper</a></div>
-        </article>
-        <article class="publication-item reveal" data-type="conference" data-search="2020 hamiltonian monte carlo path integral stochastic optimal control ieee med">
-          <div class="pub-year">2020</div>
-          <div class="pub-main"><span class="pub-type">Conference</span><h3>Hamiltonian Monte Carlo Based Path Integral for Stochastic Optimal Control</h3><p>P. Akshay, <strong>V. S. Donge</strong>, S. Kharade, S. R. Wagh, N. M. Singh · IEEE MED</p></div>
-          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Hamiltonian Monte Carlo paper">Cite</button><a class="pub-link" href="https://doi.org/10.1109/MED48522.2020.9167383" target="_blank" rel="noopener" aria-label="Open Hamiltonian Monte Carlo paper">View paper</a></div>
-        </article>
-        <article class="publication-item reveal" data-type="conference" data-search="2020 adaptive dynamic programming optimal synchronization kuramoto oscillator american control conference acc">
-          <div class="pub-year">2020</div>
-          <div class="pub-main"><span class="pub-type">Conference</span><h3>Adaptive Dynamic Programming for Optimal Synchronization of Kuramoto Oscillator</h3><p><strong>V. S. Donge</strong>, K. Shalini, S. Kharade, N. M. Singh · American Control Conference</p></div>
-          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Adaptive Dynamic Programming paper">Cite</button><a class="pub-link" href="https://doi.org/10.23919/ACC45564.2020.9147434" target="_blank" rel="noopener" aria-label="Open Adaptive Dynamic Programming paper">View paper</a></div>
-        </article>
-        <article class="publication-item reveal" data-type="conference" data-search="2020 on policy approximate dynamic programming optimal control nonlinear systems codit">
-          <div class="pub-year">2020</div>
-          <div class="pub-main"><span class="pub-type">Conference</span><h3>On-Policy Approximate Dynamic Programming for Optimal Control of Nonlinear Systems</h3><p>K. Shalini, <strong>V. S. Donge</strong>, S. Kharade · IEEE CoDIT</p></div>
-          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for On-Policy Approximate Dynamic Programming paper">Cite</button><a class="pub-link" href="https://doi.org/10.1109/CODIT49905.2020.9263879" target="_blank" rel="noopener" aria-label="Open On-Policy Approximate Dynamic Programming paper">View paper</a></div>
-        </article>
-        <article class="publication-item reveal" data-type="conference" data-search="2020 actor critic algorithm optimal synchronization kuramoto oscillator codit">
-          <div class="pub-year">2020</div>
-          <div class="pub-main"><span class="pub-type">Conference</span><h3>Actor-Critic Algorithm for Optimal Synchronization of Kuramoto Oscillator</h3><p><strong>V. S. Donge</strong>, K. Shalini, S. Kharade · IEEE CoDIT</p></div>
-          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for Actor-Critic Algorithm paper">Cite</button><a class="pub-link" href="https://doi.org/10.1109/CODIT49905.2020.9263785" target="_blank" rel="noopener" aria-label="Open Actor-Critic Algorithm paper">View paper</a></div>
-        </article>
-        <article class="publication-item reveal" data-type="dissertation" data-search="2023 phd dissertation learning control complex multiagent systems university texas arlington">
-          <div class="pub-year">2023</div>
-          <div class="pub-main"><span class="pub-type">Dissertation</span><h3>Learning and Control for Complex Multiagent Systems</h3><p><strong>V. S. Donge</strong> · The University of Texas at Arlington</p></div>
-          <div class="pub-actions"><button class="pub-copy" type="button" data-copy-cite aria-label="Copy citation for doctoral dissertation">Cite</button><a class="pub-link" href="https://rc.library.uta.edu/uta-ir/handle/10106/31336" target="_blank" rel="noopener" aria-label="Open doctoral dissertation">View thesis</a></div>
-        </article>
-        <p class="no-results" hidden>No publications match that search.</p>
-      </div>
-    </section>
-
-    <section class="section journey-section" id="journey" aria-labelledby="journey-title">
-      <div class="journey-intro reveal">
-        <p class="eyebrow"><span></span> Journey</p>
-        <h2 id="journey-title">A path through power, dynamics, and intelligent systems.</h2>
-        <p>From electrical engineering foundations in India to networked learning and grid research in the United States.</p>
-      </div>
-      <div class="timeline">
-        <article class="timeline-item reveal current">
-          <div class="timeline-date">2024 — Now</div><div class="timeline-dot"></div><div class="timeline-card"><span>Research</span><h3>Oak Ridge National Laboratory</h3><p>Postdoctoral Research Associate · AI-enabled grid coordination and power-electronics health monitoring.</p></div>
-        </article>
-        <article class="timeline-item reveal">
-          <div class="timeline-date">2021 — 2023</div><div class="timeline-dot"></div><div class="timeline-card"><span>Ph.D. · Electrical Engineering</span><h3>The University of Texas at Arlington</h3><p>Learning and Control of Complex Multiagent Systems · Advisors: Ali Davoudi and Frank L. Lewis.</p></div>
-        </article>
-        <article class="timeline-item reveal">
-          <div class="timeline-date">2018 — 2020</div><div class="timeline-dot"></div><div class="timeline-card"><span>M.Tech. · Electrical Engineering</span><h3>VJTI Mumbai</h3><p>Stochastic optimal control, path integral control, and reinforcement learning · First rank in the program.</p></div>
-        </article>
-        <article class="timeline-item reveal">
-          <div class="timeline-date">2013 — 2016</div><div class="timeline-dot"></div><div class="timeline-card"><span>B.E. · Electrical, Electronics &amp; Power</span><h3>Government College of Engineering, Aurangabad</h3><p>Built a foundation in electrical systems, power engineering, and control.</p></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section recognition-section" aria-labelledby="recognition-title">
-      <div class="section-heading compact reveal">
-        <p class="eyebrow"><span></span> Recognition &amp; service</p>
-        <h2 id="recognition-title">Contributing to the field beyond the lab.</h2>
-      </div>
-      <div class="recognition-grid">
-        <article class="recognition-card reveal">
-          <p class="card-kicker">Selected honors</p>
-          <ul>
-            <li><strong>Laxmi and Raj Mrig Endowed Graduate Fellowship</strong><span>Electrical Engineering · 2023</span></li>
-            <li><strong>Dr. Mo-Shing Chen Scholarship</strong><span>Power Systems · 2023</span></li>
-            <li><strong>AICTE Postgraduate Scholarship</strong><span>India · 2018–2020</span></li>
-          </ul>
-        </article>
-        <article class="recognition-card reveal" data-delay="1">
-          <p class="card-kicker">Professional service</p>
-          <h3>Reviewer across control, learning, and energy venues.</h3>
-          <p>IEEE Transactions on Cybernetics, TNNLS, TCNS, IEEE Transactions on Automatic Control, Automatica, L-CSS, RA-L, CDC, ACC, and ECCE.</p>
-          <div class="service-badges"><span>IEEE member</span><span>IEEE Eta Kappa Nu</span></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact" aria-labelledby="contact-title">
-      <div class="contact-orbit" aria-hidden="true"><i></i><i></i><i></i></div>
-      <div class="contact-inner reveal">
-        <p class="eyebrow light"><span></span> Open to collaboration</p>
-        <h2 id="contact-title">Have a difficult system to understand—or a critical one to control?</h2>
-        <p>I’m interested in collaborations across grid intelligence, data-driven control, and energy asset reliability.</p>
-        <div class="contact-actions">
-          <a class="button button-dark" href="mailto:vrushabhdonge@gmail.com">Start a conversation</a>
-          <a class="text-link" href="https://www.linkedin.com/in/vrushabh-donge/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="text-link" href="https://github.com/vrushabhd1" target="_blank" rel="noopener">GitHub</a>
-        </div>
+      <div class="overview-grid">
+        <a class="overview-card reveal" href="research/">
+          <span class="case-meta">01 · Research &amp; Work</span>
+          <h3>Applied systems, 33-bus control &amp; research stack</h3>
+          <p>Interactive feeder voltage coordination, power-electronics health intelligence, Koopman/DMD RL, and core domain principles.</p>
+          <span class="overview-arrow">Open Research &amp; Work →</span>
+        </a>
+        <a class="overview-card reveal" data-delay="1" href="publications/">
+          <span class="case-meta">02 · Publications</span>
+          <h3>13 peer-reviewed papers &amp; dissertation</h3>
+          <p>Searchable archive across IEEE TCNS, TNNLS, Cybernetics, CDC, ACC, and ECCE with one-click citation copy.</p>
+          <span class="overview-arrow">Open Publications →</span>
+        </a>
+        <a class="overview-card reveal" href="journey/">
+          <span class="case-meta">03 · Journey</span>
+          <h3>ORNL, UT Arlington, VJTI &amp; IEEE service</h3>
+          <p>Academic milestones from Mumbai to Oak Ridge National Laboratory, fellowships, scholarships, and peer-review venues.</p>
+          <span class="overview-arrow">Open Journey →</span>
+        </a>
+        <a class="overview-card reveal" data-delay="1" href="blogs/">
+          <span class="case-meta">04 · Blogs</span>
+          <h3>The World Is Becoming a Computer</h3>
+          <p>Essays and field notes on data centers, the electric grid as a power rail, and closed-loop infrastructure.</p>
+          <span class="overview-arrow">Read Blogs →</span>
+        </a>
       </div>
     </section>
   </main>

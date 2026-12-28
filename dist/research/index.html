@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Applied research and engineering work across distribution grid coordination, power-electronics reliability, reinforcement learning, and dynamical systems.">
+  <meta name="theme-color" content="#06140f">
+  <link rel="canonical" href="https://vrushabhd1.github.io/research/">
+  <meta property="og:title" content="Research &amp; Work — Vrushabh Donge">
+  <meta property="og:description" content="Grid modernization, power-electronics health monitoring, data-efficient RL, and core research domains.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vrushabhd1.github.io/research/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('vd-theme');
+        const theme = saved === 'light' ? 'light' : 'dark';
+        document.documentElement.dataset.theme = theme;
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#f5f8f2' : '#06140f');
+      } catch {}
+    })();
+  </script>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../script.js" defer></script>
+  <title>Research &amp; Work — Vrushabh Donge</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
+    <a class="brand" href="../" aria-label="Vrushabh Donge, home">
+      <span class="brand-mark">VD</span>
+      <span class="brand-copy"><strong>Vrushabh Donge</strong><small>Research portfolio</small></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+      <a href="./" class="is-active" aria-current="page">Research &amp; Work</a>
+      <a href="../publications/">Publications</a>
+      <a href="../journey/">Journey</a>
+      <a href="../blogs/">Blogs</a>
+      <a class="nav-contact" href="../connect/">Connect</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" aria-pressed="false" title="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+        </svg>
+      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span><span class="sr-only">Open navigation</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section work-section page-top" id="work" aria-labelledby="work-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Research &amp; work</p>
+        <h1 id="work-title">From dynamic models to decisions that hold up in the real world.</h1>
+        <p>I work across the full loop: sensing the system, learning its behavior, optimizing a response, and testing the result in realistic energy workflows.</p>
+      </div>
+
+      <article class="feature-case reveal">
+        <div class="case-copy">
+          <p class="case-meta">Oak Ridge National Laboratory · Grid modernization</p>
+          <h2>Coordinating voltage across a changing distribution grid.</h2>
+          <p>Developed a neural-network-based network coordinator to limit feeder voltage deviations, supported by an end-to-end co-simulation workflow connecting MATLAB/Simulink, OpenDSS, and Python.</p>
+          <ul class="tag-list" aria-label="Methods">
+            <li>Neural networks</li><li>OpenDSS</li><li>Co-simulation</li><li>Voltage regulation</li>
+          </ul>
+        </div>
+        <div class="case-visual voltage-demo" data-mode="compare" aria-label="Interactive feeder voltage profile">
+          <div class="chart-head">
+            <div class="chart-title-group">
+              <span>Feeder voltage profile</span>
+              <output class="chart-readout" data-chart-readout>ANSI C84.1 · 0.95–1.05 p.u.</output>
+            </div>
+            <div class="chart-modes" role="group" aria-label="Voltage profile view">
+              <button class="chart-mode active" type="button" data-chart-mode="compare" aria-pressed="true">Compare</button>
+              <button class="chart-mode" type="button" data-chart-mode="raw" aria-pressed="false">Baseline</button>
+              <button class="chart-mode" type="button" data-chart-mode="control" aria-pressed="false">Coordinated</button>
+            </div>
+          </div>
+          <svg class="voltage-svg" viewBox="0 0 640 300" data-voltage-svg tabindex="0" role="img" aria-label="Interactive 33-bus distribution feeder voltage profile comparing uncoordinated baseline excursions against neural-network coordinated regulation within 0.95 to 1.05 per-unit">
+            <defs>
+              <linearGradient id="area-fill" x1="0" y1="0" x2="0" y2="1">
+                <stop stop-color="#bdff50" stop-opacity=".24"/>
+                <stop offset="1" stop-color="#bdff50" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <g class="grid-lines">
+              <path d="M52 60H612M52 105H612M52 150H612M52 195H612M52 240H612"/>
+              <path d="M52 36V256M227 36V256M420 36V256M612 36V256"/>
+            </g>
+            <rect x="52" y="105" width="560" height="90" rx="4" class="control-band"/>
+            <path class="nominal-line" d="M52 150H612"/>
+            <g class="axis-labels" aria-hidden="true">
+              <text x="44" y="109" text-anchor="end">1.05</text>
+              <text x="44" y="154" text-anchor="end">1.00</text>
+              <text x="44" y="199" text-anchor="end">0.95</text>
+              <text x="52" y="276" text-anchor="start">Bus 01</text>
+              <text x="227" y="276" text-anchor="middle">Bus 11</text>
+              <text x="420" y="276" text-anchor="middle">Bus 22</text>
+              <text x="612" y="276" text-anchor="end">Bus 33</text>
+            </g>
+            <path class="area" data-area-path d="M52 141 C130 135 200 138 280 144 S440 156 612 147 L612 256 L52 256Z"/>
+            <path class="line line-raw" data-raw-path d="M52 139 C120 110 155 88 210 92 S350 218 460 220 S560 198 612 196"/>
+            <path class="line line-control" data-control-path d="M52 141 C130 135 200 138 280 144 S440 156 612 147"/>
+            <g class="chart-cursor" data-chart-cursor hidden>
+              <line data-cursor-line x1="52" x2="52" y1="36" y2="256"/>
+              <circle class="cursor-dot raw" data-cursor-raw cx="52" cy="139" r="5"/>
+              <circle class="cursor-dot control" data-cursor-control cx="52" cy="141" r="6"/>
+            </g>
+          </svg>
+          <div class="chart-footer">
+            <div class="chart-legend">
+              <span><i class="raw-dot"></i>Baseline</span>
+              <span><i class="control-dot"></i>NN Coordinated</span>
+            </div>
+            <span class="chart-stat" data-chart-stat>Max |ΔV|: 0.013 p.u. · 33/33 buses in band</span>
+          </div>
+        </div>
+      </article>
+
+      <div class="case-grid">
+        <article class="case-card reveal">
+          <div class="case-icon health-icon" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+          <p class="case-meta">Power electronics · Reliability</p>
+          <h3>Turning degradation signals into asset-health intelligence.</h3>
+          <p>Designed health-monitoring methods for power semiconductor modules, including real-time degradation classification and a physics-of-failure-informed LSTM framework.</p>
+          <ul class="tag-list"><li>Diagnostics</li><li>Prognostics</li><li>Physics-informed ML</li></ul>
+        </article>
+        <article class="case-card reveal" data-delay="1">
+          <div class="case-icon mode-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <p class="case-meta">Reinforcement learning · Scalable control</p>
+          <h3>Learning useful control policies from less data.</h3>
+          <p>Developed accelerated and data-efficient model-free RL methods using dynamic mode decomposition and Koopman operators, with validation on consensus and power-system networks.</p>
+          <ul class="tag-list"><li>DMD</li><li>Koopman operators</li><li>Optimal control</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section research-section" id="research" aria-labelledby="research-title">
+      <div class="research-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span></span> Research perspective</p>
+          <h2 id="research-title">The grid is not just infrastructure. It is a learning system.</h2>
+          <p>My work connects algorithms to physical behavior, so intelligent decisions remain explainable, constrained, and operationally useful.</p>
+        </div>
+        <div class="research-principles">
+          <article class="principle reveal">
+            <div class="principle-mark sensing" aria-hidden="true"></div>
+            <div><h3>Observe the right signals</h3><p>Fuse data, models, and domain knowledge to expose the behavior that matters.</p></div>
+          </article>
+          <article class="principle reveal">
+            <div class="principle-mark learning" aria-hidden="true"></div>
+            <div><h3>Learn with structure</h3><p>Use system dynamics and physics to make learning faster, safer, and more data-efficient.</p></div>
+          </article>
+          <article class="principle reveal">
+            <div class="principle-mark control" aria-hidden="true"></div>
+            <div><h3>Act under constraints</h3><p>Translate intelligence into scalable control and optimization for real operating conditions.</p></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="domain-groups reveal" aria-label="Research domains and technical stack">
+        <div class="domain-group">
+          <p class="domain-kicker">Control &amp; Dynamical Systems</p>
+          <div class="capability-cloud">
+            <span>Real-time control</span><span>Optimal control</span><span>Nonlinear control</span><span>Feedback control</span><span>Linear control systems</span><span>Distributed decision &amp; control</span><span>Dynamical systems</span><span>Dynamic boundary</span><span>Multi-agent systems</span><span>Applied mathematics</span>
+          </div>
+        </div>
+        <div class="domain-group">
+          <p class="domain-kicker">Machine Learning &amp; Optimization</p>
+          <div class="capability-cloud">
+            <span>Reinforcement learning</span><span>Machine learning</span><span>Deep learning</span><span>Neural networks</span><span>Feedforward &amp; backpropagation</span><span>Surrogate learning</span><span>Optimization &amp; MPC</span><span>Physics-informed ML</span><span>Time-series modeling</span>
+          </div>
+        </div>
+        <div class="domain-group">
+          <p class="domain-kicker">Grid, Power Electronics &amp; Markets</p>
+          <div class="capability-cloud">
+            <span>Grid modernization</span><span>Power systems</span><span>Microgrids</span><span>Networked microgrids</span><span>Grid analytics</span><span>Electricity markets</span><span>Power electronics</span><span>Semiconductor power modules</span><span>Health monitoring</span><span>Transformers</span><span>Critical minerals</span>
+          </div>
+        </div>
+        <div class="domain-group">
+          <p class="domain-kicker">Simulation &amp; Engineering Stack</p>
+          <div class="capability-cloud">
+            <span>MATLAB / Simulink</span><span>Python</span><span>OpenDSS</span><span>PyTorch</span><span>TensorFlow</span><span>CVX</span><span>Typhoon HIL</span><span>DIgSILENT PowerFactory</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><span class="brand-mark small">VD</span><p>AI, control &amp; energy systems.<br>Oak Ridge, Tennessee.</p></div>
+    <div class="footer-links"><a href="https://www.webofscience.com/wos/author/record/AFN-3353-2022" target="_blank" rel="noopener">Web of Science</a><a href="https://www.researchgate.net/profile/Vrushabh-Donge" target="_blank" rel="noopener">ResearchGate</a><a href="../assets/vrushabh-donge-cv.pdf" target="_blank" rel="noopener">CV</a></div>
+    <p class="copyright">© <span data-year></span> Vrushabh Donge</p>
+  </footer>
+</body>
+</html>

@@ -432,17 +432,16 @@ def render_header(root_prefix: str, blogs_href: str, is_hub: bool) -> str:
 
   <header class="site-header" data-header>
     <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
-    <a class="brand" href="{root_prefix}#top" aria-label="Vrushabh Donge, home">
+    <a class="brand" href="{root_prefix}" aria-label="Vrushabh Donge, home">
       <span class="brand-mark">VD</span>
       <span class="brand-copy"><strong>Vrushabh Donge</strong><small>Research portfolio</small></span>
     </a>
     <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-      <a href="{root_prefix}#work">Work</a>
-      <a href="{root_prefix}#research">Research</a>
-      <a href="{root_prefix}#publications">Publications</a>
-      <a href="{root_prefix}#journey">Journey</a>
+      <a href="{root_prefix}research/">Research &amp; Work</a>
+      <a href="{root_prefix}publications/">Publications</a>
+      <a href="{root_prefix}journey/">Journey</a>
       <a href="{blogs_href}"{blogs_attrs}>Blogs</a>
-      <a class="nav-contact" href="{root_prefix}#contact">Connect</a>
+      <a class="nav-contact" href="{root_prefix}connect/">Connect</a>
     </nav>
     <div class="header-actions">
       <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" aria-pressed="false" title="Toggle theme">
@@ -553,7 +552,7 @@ def render_hub_page(posts: list[dict[str, Any]]) -> str:
         </div>
         <div class="publication-links">
           <a href="feed.xml">RSS feed</a>
-          <a href="../#publications">Publications</a>
+          <a href="../publications/">Publications</a>
         </div>
       </div>
 
